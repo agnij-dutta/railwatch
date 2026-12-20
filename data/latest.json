@@ -1,6 +1,6 @@
 {
  "schemaVersion": 1,
- "generatedAt": "2026-12-19T09:29:33.722Z",
+ "generatedAt": "2026-12-20T09:37:25.561Z",
  "recomputedAt": null,
  "defaultAmountUsd": 1000,
  "amountsUsd": [
@@ -25,21 +25,21 @@
     "id": "wise",
     "label": "Wise mid-market",
     "rate": 92.4132,
-    "asOf": "2026-12-19T09:29:25Z",
+    "asOf": "2026-12-20T09:37:17Z",
     "ok": true
    },
    {
     "id": "coinbase",
     "label": "Coinbase exchange rates",
     "rate": 92.33880733333334,
-    "asOf": "2026-12-19T09:29:32.987Z",
+    "asOf": "2026-12-20T09:37:24.474Z",
     "ok": true
    },
    {
     "id": "er-api",
     "label": "ExchangeRate-API (open)",
-    "rate": 92.470696,
-    "asOf": "2026-12-19T00:02:31.000Z",
+    "rate": 92.668193,
+    "asOf": "2026-12-20T00:02:31.000Z",
     "ok": true
    },
    {
@@ -56,14 +56,54 @@
   "providerQuotes": {
    "100": [
     {
+     "alias": "remitly",
+     "name": "Remitly",
+     "type": "moneyTransferProvider",
+     "fee": 3.99,
+     "rate": 91.94,
+     "receivedAmount": 8827.16,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "wells-fargo",
+     "name": "Wells Fargo",
+     "type": "bank",
+     "fee": 0,
+     "rate": 89.568824181,
+     "receivedAmount": 8956.88,
+     "collectedAt": "2026-12-18T16:45:55Z",
+     "sourceCountry": "US"
+    },
+    {
      "alias": "xoom",
      "name": "Xoom",
      "type": "moneyTransferProvider",
      "fee": 2.99,
      "rate": 92.0736,
      "receivedAmount": 8932.06,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.1105,
+     "receivedAmount": 9119.86,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 1.99,
+     "rate": 91.8867,
+     "receivedAmount": 9005.82,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
+     "sourceCountry": "US"
     },
     {
      "alias": "chase",
@@ -76,54 +116,14 @@
      "sourceCountry": "US"
     },
     {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 3.99,
-     "rate": 91.94,
-     "receivedAmount": 8827.16,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.1105,
-     "receivedAmount": 9119.86,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
      "alias": "wise",
      "name": "Wise",
      "type": "moneyTransferProvider",
      "fee": 7.5,
      "rate": 92.4132,
      "receivedAmount": 8548.22,
-     "collectedAt": "2026-12-19T09:29:25Z",
+     "collectedAt": "2026-12-20T09:37:17Z",
      "sourceCountry": null
-    },
-    {
-     "alias": "western-union",
-     "name": "Western Union",
-     "type": "moneyTransferProvider",
-     "fee": 1.99,
-     "rate": 91.8867,
-     "receivedAmount": 9005.82,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "wells-fargo",
-     "name": "Wells Fargo",
-     "type": "bank",
-     "fee": 0,
-     "rate": 89.568824181,
-     "receivedAmount": 8956.88,
-     "collectedAt": "2026-12-18T16:45:55Z",
-     "sourceCountry": "US"
     }
    ],
    "200": [
@@ -134,38 +134,8 @@
      "fee": 3.99,
      "rate": 91.94,
      "receivedAmount": 18021.16,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
-    },
-    {
-     "alias": "wise",
-     "name": "Wise",
-     "type": "moneyTransferProvider",
-     "fee": 7.92,
-     "rate": 92.4132,
-     "receivedAmount": 17750.73,
-     "collectedAt": "2026-12-19T09:29:26Z",
-     "sourceCountry": null
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.1105,
-     "receivedAmount": 18330.91,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "ofx",
-     "name": "OFX",
-     "type": "moneyTransferProvider",
-     "fee": 5,
-     "rate": 89.3055093927,
-     "receivedAmount": 17414.57,
-     "collectedAt": "2026-12-17T20:42:46.116673Z",
-     "sourceCountry": null
     },
     {
      "alias": "wells-fargo",
@@ -184,8 +154,18 @@
      "fee": 2.69,
      "rate": 92.0736,
      "receivedAmount": 18167.04,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.1105,
+     "receivedAmount": 18330.91,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
     },
     {
      "alias": "western-union",
@@ -194,8 +174,18 @@
      "fee": 1.99,
      "rate": 91.8867,
      "receivedAmount": 18194.49,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
      "sourceCountry": "US"
+    },
+    {
+     "alias": "ofx",
+     "name": "OFX",
+     "type": "moneyTransferProvider",
+     "fee": 5,
+     "rate": 89.3055093927,
+     "receivedAmount": 17414.57,
+     "collectedAt": "2026-12-17T20:42:46.116673Z",
+     "sourceCountry": null
     },
     {
      "alias": "chase",
@@ -206,29 +196,19 @@
      "receivedAmount": 17462.04,
      "collectedAt": "2026-12-16T01:42:01Z",
      "sourceCountry": "US"
-    }
-   ],
-   "300": [
+    },
     {
      "alias": "wise",
      "name": "Wise",
      "type": "moneyTransferProvider",
-     "fee": 8.34,
+     "fee": 7.92,
      "rate": 92.4132,
-     "receivedAmount": 26953.23,
-     "collectedAt": "2026-12-19T09:29:26Z",
+     "receivedAmount": 17750.73,
+     "collectedAt": "2026-12-20T09:37:17Z",
      "sourceCountry": null
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.1105,
-     "receivedAmount": 27541.96,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
+    }
+   ],
+   "300": [
     {
      "alias": "chase",
      "name": "Chase (US)",
@@ -250,14 +230,54 @@
      "sourceCountry": "US"
     },
     {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.1105,
+     "receivedAmount": 27541.96,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "wise",
+     "name": "Wise",
+     "type": "moneyTransferProvider",
+     "fee": 8.34,
+     "rate": 92.4132,
+     "receivedAmount": 26953.23,
+     "collectedAt": "2026-12-20T09:37:18Z",
+     "sourceCountry": null
+    },
+    {
+     "alias": "remitly",
+     "name": "Remitly",
+     "type": "moneyTransferProvider",
+     "fee": 3.99,
+     "rate": 91.94,
+     "receivedAmount": 27215.16,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
+     "sourceCountry": "US"
+    },
+    {
      "alias": "xoom",
      "name": "Xoom",
      "type": "moneyTransferProvider",
      "fee": 2.79,
      "rate": 92.0736,
      "receivedAmount": 27365.19,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
+    },
+    {
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 1.99,
+     "rate": 91.8867,
+     "receivedAmount": 27383.16,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
+     "sourceCountry": "US"
     },
     {
      "alias": "ofx",
@@ -268,37 +288,37 @@
      "receivedAmount": 26345.13,
      "collectedAt": "2026-12-17T20:42:46.116673Z",
      "sourceCountry": null
-    },
-    {
-     "alias": "western-union",
-     "name": "Western Union",
-     "type": "moneyTransferProvider",
-     "fee": 1.99,
-     "rate": 91.8867,
-     "receivedAmount": 27383.16,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 3.99,
-     "rate": 91.94,
-     "receivedAmount": 27215.16,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
-     "sourceCountry": "US"
     }
    ],
    "500": [
     {
-     "alias": "western-union",
-     "name": "Western Union",
+     "alias": "wise",
+     "name": "Wise",
      "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 91.8867,
-     "receivedAmount": 45943.35,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "fee": 9.18,
+     "rate": 92.4132,
+     "receivedAmount": 45358.25,
+     "collectedAt": "2026-12-20T09:37:18Z",
+     "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.1105,
+     "receivedAmount": 45964.06,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "chase",
+     "name": "Chase (US)",
+     "type": "bank",
+     "fee": 5,
+     "rate": 89.5489006067,
+     "receivedAmount": 44326.71,
+     "collectedAt": "2026-12-16T01:42:01Z",
      "sourceCountry": "US"
     },
     {
@@ -318,7 +338,7 @@
      "fee": 3.49,
      "rate": 92.0736,
      "receivedAmount": 45715.46,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
     },
     {
@@ -332,13 +352,13 @@
      "sourceCountry": null
     },
     {
-     "alias": "chase",
-     "name": "Chase (US)",
-     "type": "bank",
-     "fee": 5,
-     "rate": 89.5489006067,
-     "receivedAmount": 44326.71,
-     "collectedAt": "2026-12-16T01:42:01Z",
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 91.8867,
+     "receivedAmount": 45943.35,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
      "sourceCountry": "US"
     },
     {
@@ -348,41 +368,11 @@
      "fee": 3.99,
      "rate": 91.94,
      "receivedAmount": 45603.16,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.1105,
-     "receivedAmount": 45964.06,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "wise",
-     "name": "Wise",
-     "type": "moneyTransferProvider",
-     "fee": 9.18,
-     "rate": 92.4132,
-     "receivedAmount": 45358.25,
-     "collectedAt": "2026-12-19T09:29:27Z",
-     "sourceCountry": null
     }
    ],
    "750": [
-    {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 3.99,
-     "rate": 91.94,
-     "receivedAmount": 68588.16,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
-     "sourceCountry": "US"
-    },
     {
      "alias": "wise",
      "name": "Wise",
@@ -390,7 +380,7 @@
      "fee": 10.21,
      "rate": 92.4132,
      "receivedAmount": 68366.36,
-     "collectedAt": "2026-12-19T09:29:27Z",
+     "collectedAt": "2026-12-20T09:37:19Z",
      "sourceCountry": null
     },
     {
@@ -400,18 +390,18 @@
      "fee": 0.99,
      "rate": 92.1105,
      "receivedAmount": 68991.69,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
      "sourceCountry": "US"
     },
     {
-     "alias": "ofx",
-     "name": "OFX",
-     "type": "moneyTransferProvider",
+     "alias": "chase",
+     "name": "Chase (US)",
+     "type": "bank",
      "fee": 5,
-     "rate": 89.3055093927,
-     "receivedAmount": 66532.6,
-     "collectedAt": "2026-12-17T20:42:46.116673Z",
-     "sourceCountry": null
+     "rate": 89.5489006067,
+     "receivedAmount": 66713.93,
+     "collectedAt": "2026-12-16T01:42:01Z",
+     "sourceCountry": "US"
     },
     {
      "alias": "wells-fargo",
@@ -430,7 +420,17 @@
      "fee": 2.79,
      "rate": 92.0736,
      "receivedAmount": 68798.31,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
+     "sourceCountry": null
+    },
+    {
+     "alias": "ofx",
+     "name": "OFX",
+     "type": "moneyTransferProvider",
+     "fee": 5,
+     "rate": 89.3055093927,
+     "receivedAmount": 66532.6,
+     "collectedAt": "2026-12-17T20:42:46.116673Z",
      "sourceCountry": null
     },
     {
@@ -440,21 +440,31 @@
      "fee": 0,
      "rate": 91.8867,
      "receivedAmount": 68915.03,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
      "sourceCountry": "US"
     },
     {
-     "alias": "chase",
-     "name": "Chase (US)",
-     "type": "bank",
-     "fee": 5,
-     "rate": 89.5489006067,
-     "receivedAmount": 66713.93,
-     "collectedAt": "2026-12-16T01:42:01Z",
+     "alias": "remitly",
+     "name": "Remitly",
+     "type": "moneyTransferProvider",
+     "fee": 3.99,
+     "rate": 91.94,
+     "receivedAmount": 68588.16,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
     }
    ],
    "1000": [
+    {
+     "alias": "remitly",
+     "name": "Remitly",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 92.03,
+     "receivedAmount": 92030,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
+     "sourceCountry": "US"
+    },
     {
      "alias": "wells-fargo",
      "name": "Wells Fargo",
@@ -466,34 +476,34 @@
      "sourceCountry": "US"
     },
     {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.1105,
-     "receivedAmount": 92019.31,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 92.03,
-     "receivedAmount": 92030,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
-     "sourceCountry": "US"
-    },
-    {
      "alias": "xoom",
      "name": "Xoom",
      "type": "moneyTransferProvider",
      "fee": 0,
      "rate": 92.1116,
      "receivedAmount": 92111.6,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.1105,
+     "receivedAmount": 92019.31,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 91.8867,
+     "receivedAmount": 91886.7,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
+     "sourceCountry": "US"
     },
     {
      "alias": "ofx",
@@ -504,16 +514,6 @@
      "receivedAmount": 88858.98,
      "collectedAt": "2026-12-17T20:42:46.116673Z",
      "sourceCountry": null
-    },
-    {
-     "alias": "western-union",
-     "name": "Western Union",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 91.8867,
-     "receivedAmount": 91886.7,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
-     "sourceCountry": "US"
     },
     {
      "alias": "chase",
@@ -532,11 +532,21 @@
      "fee": 11.27,
      "rate": 92.4132,
      "receivedAmount": 91371.7,
-     "collectedAt": "2026-12-19T09:29:05Z",
+     "collectedAt": "2026-12-20T09:36:56Z",
      "sourceCountry": null
     }
    ],
    "1500": [
+    {
+     "alias": "remitly",
+     "name": "Remitly",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 92.03,
+     "receivedAmount": 138045,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
+     "sourceCountry": "US"
+    },
     {
      "alias": "wise",
      "name": "Wise",
@@ -544,7 +554,7 @@
      "fee": 13.36,
      "rate": 92.4132,
      "receivedAmount": 137385.16,
-     "collectedAt": "2026-12-19T09:29:29Z",
+     "collectedAt": "2026-12-20T09:37:20Z",
      "sourceCountry": null
     },
     {
@@ -554,18 +564,18 @@
      "fee": 0.99,
      "rate": 92.203,
      "receivedAmount": 138213.22,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
      "sourceCountry": "US"
     },
     {
-     "alias": "chase",
-     "name": "Chase (US)",
-     "type": "bank",
+     "alias": "ofx",
+     "name": "OFX",
+     "type": "moneyTransferProvider",
      "fee": 5,
-     "rate": 89.5489006067,
-     "receivedAmount": 133875.61,
-     "collectedAt": "2026-12-16T01:42:01Z",
-     "sourceCountry": "US"
+     "rate": 89.3055093927,
+     "receivedAmount": 133511.74,
+     "collectedAt": "2026-12-17T20:42:46.116673Z",
+     "sourceCountry": null
     },
     {
      "alias": "wells-fargo",
@@ -584,17 +594,7 @@
      "fee": 0,
      "rate": 92.1116,
      "receivedAmount": 138167.4,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
-     "sourceCountry": null
-    },
-    {
-     "alias": "ofx",
-     "name": "OFX",
-     "type": "moneyTransferProvider",
-     "fee": 5,
-     "rate": 89.3055093927,
-     "receivedAmount": 133511.74,
-     "collectedAt": "2026-12-17T20:42:46.116673Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
     },
     {
@@ -604,17 +604,17 @@
      "fee": 0,
      "rate": 91.9791,
      "receivedAmount": 137968.65,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
      "sourceCountry": "US"
     },
     {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 92.03,
-     "receivedAmount": 138045,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
+     "alias": "chase",
+     "name": "Chase (US)",
+     "type": "bank",
+     "fee": 5,
+     "rate": 89.5489006067,
+     "receivedAmount": 133875.61,
+     "collectedAt": "2026-12-16T01:42:01Z",
      "sourceCountry": "US"
     }
    ],
@@ -626,7 +626,7 @@
      "fee": 15.44,
      "rate": 92.4132,
      "receivedAmount": 183399.54,
-     "collectedAt": "2026-12-19T09:29:29Z",
+     "collectedAt": "2026-12-20T09:37:21Z",
      "sourceCountry": null
     },
     {
@@ -636,7 +636,7 @@
      "fee": 0.99,
      "rate": 92.203,
      "receivedAmount": 184314.72,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
      "sourceCountry": "US"
     },
     {
@@ -666,7 +666,7 @@
      "fee": 0,
      "rate": 92.1529,
      "receivedAmount": 184305.8,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
     },
     {
@@ -686,7 +686,7 @@
      "fee": 0,
      "rate": 91.9791,
      "receivedAmount": 183958.2,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
      "sourceCountry": "US"
     },
     {
@@ -696,39 +696,19 @@
      "fee": 0,
      "rate": 92.03,
      "receivedAmount": 184060,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
     }
    ],
    "3000": [
     {
-     "alias": "wise",
-     "name": "Wise",
+     "alias": "remitly",
+     "name": "Remitly",
      "type": "moneyTransferProvider",
-     "fee": 19.63,
-     "rate": 92.4132,
-     "receivedAmount": 275425.53,
-     "collectedAt": "2026-12-19T09:29:30Z",
-     "sourceCountry": null
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.203,
-     "receivedAmount": 276517.72,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "chase",
-     "name": "Chase (US)",
-     "type": "bank",
-     "fee": 5,
-     "rate": 89.5489006067,
-     "receivedAmount": 268198.96,
-     "collectedAt": "2026-12-16T01:42:01Z",
+     "fee": 0,
+     "rate": 92.03,
+     "receivedAmount": 276090,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
     },
     {
@@ -748,8 +728,28 @@
      "fee": 0,
      "rate": 92.1529,
      "receivedAmount": 276458.7,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.203,
+     "receivedAmount": 276517.72,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 91.9791,
+     "receivedAmount": 275937.3,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
+     "sourceCountry": "US"
     },
     {
      "alias": "ofx",
@@ -762,27 +762,47 @@
      "sourceCountry": null
     },
     {
-     "alias": "western-union",
-     "name": "Western Union",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 91.9791,
-     "receivedAmount": 275937.3,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "alias": "chase",
+     "name": "Chase (US)",
+     "type": "bank",
+     "fee": 5,
+     "rate": 89.5489006067,
+     "receivedAmount": 268198.96,
+     "collectedAt": "2026-12-16T01:42:01Z",
      "sourceCountry": "US"
     },
+    {
+     "alias": "wise",
+     "name": "Wise",
+     "type": "moneyTransferProvider",
+     "fee": 19.63,
+     "rate": 92.4132,
+     "receivedAmount": 275425.53,
+     "collectedAt": "2026-12-20T09:37:22Z",
+     "sourceCountry": null
+    }
+   ],
+   "5000": [
     {
      "alias": "remitly",
      "name": "Remitly",
      "type": "moneyTransferProvider",
      "fee": 0,
-     "rate": 92.03,
-     "receivedAmount": 276090,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
+     "rate": 92.07,
+     "receivedAmount": 460350,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
-    }
-   ],
-   "5000": [
+    },
+    {
+     "alias": "wells-fargo",
+     "name": "Wells Fargo",
+     "type": "bank",
+     "fee": 0,
+     "rate": 89.5744036742,
+     "receivedAmount": 447872.02,
+     "collectedAt": "2026-12-18T16:46:25Z",
+     "sourceCountry": "US"
+    },
     {
      "alias": "xoom",
      "name": "Xoom",
@@ -790,7 +810,37 @@
      "fee": 0,
      "rate": 92.1529,
      "receivedAmount": 460764.5,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
+     "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.203,
+     "receivedAmount": 460923.72,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 91.9791,
+     "receivedAmount": 459895.5,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "ofx",
+     "name": "OFX",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 90.1809927462,
+     "receivedAmount": 450904.96,
+     "collectedAt": "2026-12-17T20:42:46.116673Z",
      "sourceCountry": null
     },
     {
@@ -804,67 +854,27 @@
      "sourceCountry": "US"
     },
     {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 92.07,
-     "receivedAmount": 460350,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.203,
-     "receivedAmount": 460923.72,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
      "alias": "wise",
      "name": "Wise",
      "type": "moneyTransferProvider",
      "fee": 28,
      "rate": 92.4132,
      "receivedAmount": 459478.43,
-     "collectedAt": "2026-12-19T09:29:31Z",
+     "collectedAt": "2026-12-20T09:36:47Z",
      "sourceCountry": null
-    },
-    {
-     "alias": "ofx",
-     "name": "OFX",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 90.1809927462,
-     "receivedAmount": 450904.96,
-     "collectedAt": "2026-12-17T20:42:46.116673Z",
-     "sourceCountry": null
-    },
-    {
-     "alias": "western-union",
-     "name": "Western Union",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 91.9791,
-     "receivedAmount": 459895.5,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "wells-fargo",
-     "name": "Wells Fargo",
-     "type": "bank",
-     "fee": 0,
-     "rate": 89.5744036742,
-     "receivedAmount": 447872.02,
-     "collectedAt": "2026-12-18T16:46:25Z",
-     "sourceCountry": "US"
     }
    ],
    "7500": [
+    {
+     "alias": "remitly",
+     "name": "Remitly",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 92.07,
+     "receivedAmount": 690525,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
+     "sourceCountry": "US"
+    },
     {
      "alias": "wise",
      "name": "Wise",
@@ -872,7 +882,7 @@
      "fee": 38.45,
      "rate": 92.4132,
      "receivedAmount": 689545.71,
-     "collectedAt": "2026-12-19T09:29:31Z",
+     "collectedAt": "2026-12-20T09:37:23Z",
      "sourceCountry": null
     },
     {
@@ -882,18 +892,18 @@
      "fee": 0.99,
      "rate": 92.203,
      "receivedAmount": 691431.22,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
      "sourceCountry": "US"
     },
     {
-     "alias": "chase",
-     "name": "Chase (US)",
-     "type": "bank",
+     "alias": "ofx",
+     "name": "OFX",
+     "type": "moneyTransferProvider",
      "fee": 0,
-     "rate": 90.0124825713,
-     "receivedAmount": 675093.62,
-     "collectedAt": "2026-12-16T01:42:24Z",
-     "sourceCountry": "US"
+     "rate": 90.1809927462,
+     "receivedAmount": 676357.45,
+     "collectedAt": "2026-12-17T20:42:46.116673Z",
+     "sourceCountry": null
     },
     {
      "alias": "wells-fargo",
@@ -912,17 +922,7 @@
      "fee": 0,
      "rate": 92.1294,
      "receivedAmount": 690970.5,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
-     "sourceCountry": null
-    },
-    {
-     "alias": "ofx",
-     "name": "OFX",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 90.1809927462,
-     "receivedAmount": 676357.45,
-     "collectedAt": "2026-12-17T20:42:46.116673Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
      "sourceCountry": null
     },
     {
@@ -932,21 +932,41 @@
      "fee": 0,
      "rate": 92.1638,
      "receivedAmount": 691228.5,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
      "sourceCountry": "US"
     },
+    {
+     "alias": "chase",
+     "name": "Chase (US)",
+     "type": "bank",
+     "fee": 0,
+     "rate": 90.0124825713,
+     "receivedAmount": 675093.62,
+     "collectedAt": "2026-12-16T01:42:24Z",
+     "sourceCountry": "US"
+    }
+   ],
+   "10000": [
     {
      "alias": "remitly",
      "name": "Remitly",
      "type": "moneyTransferProvider",
      "fee": 0,
      "rate": 92.07,
-     "receivedAmount": 690525,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
+     "receivedAmount": 920700,
+     "collectedAt": "2026-12-20T08:45:10.149762Z",
      "sourceCountry": "US"
-    }
-   ],
-   "10000": [
+    },
+    {
+     "alias": "wells-fargo",
+     "name": "Wells Fargo",
+     "type": "bank",
+     "fee": 0,
+     "rate": 89.5744036742,
+     "receivedAmount": 895744.04,
+     "collectedAt": "2026-12-18T16:46:25Z",
+     "sourceCountry": "US"
+    },
     {
      "alias": "xoom",
      "name": "Xoom",
@@ -954,7 +974,37 @@
      "fee": 0,
      "rate": 92.1294,
      "receivedAmount": 921294,
-     "collectedAt": "2026-12-19T05:32:55.817740Z",
+     "collectedAt": "2026-12-20T05:24:15.394233Z",
+     "sourceCountry": null
+    },
+    {
+     "alias": "world-remit",
+     "name": "WorldRemit",
+     "type": "moneyTransferProvider",
+     "fee": 0.99,
+     "rate": 92.203,
+     "receivedAmount": 921938.72,
+     "collectedAt": "2026-12-20T08:44:46.419999Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "western-union",
+     "name": "Western Union",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 92.1638,
+     "receivedAmount": 921638,
+     "collectedAt": "2026-12-20T09:00:52.664340Z",
+     "sourceCountry": "US"
+    },
+    {
+     "alias": "ofx",
+     "name": "OFX",
+     "type": "moneyTransferProvider",
+     "fee": 0,
+     "rate": 90.1809927462,
+     "receivedAmount": 901809.93,
+     "collectedAt": "2026-12-17T20:42:46.116673Z",
      "sourceCountry": null
     },
     {
@@ -968,115 +1018,65 @@
      "sourceCountry": "US"
     },
     {
-     "alias": "remitly",
-     "name": "Remitly",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 92.07,
-     "receivedAmount": 920700,
-     "collectedAt": "2026-12-19T08:44:59.999428Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "world-remit",
-     "name": "WorldRemit",
-     "type": "moneyTransferProvider",
-     "fee": 0.99,
-     "rate": 92.203,
-     "receivedAmount": 921938.72,
-     "collectedAt": "2026-12-19T08:44:31.133371Z",
-     "sourceCountry": "US"
-    },
-    {
      "alias": "wise",
      "name": "Wise",
      "type": "moneyTransferProvider",
      "fee": 48.91,
      "rate": 92.4132,
      "receivedAmount": 919612.07,
-     "collectedAt": "2026-12-19T09:29:32Z",
+     "collectedAt": "2026-12-20T09:37:23Z",
      "sourceCountry": null
-    },
-    {
-     "alias": "ofx",
-     "name": "OFX",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 90.1809927462,
-     "receivedAmount": 901809.93,
-     "collectedAt": "2026-12-17T20:42:46.116673Z",
-     "sourceCountry": null
-    },
-    {
-     "alias": "western-union",
-     "name": "Western Union",
-     "type": "moneyTransferProvider",
-     "fee": 0,
-     "rate": 92.1638,
-     "receivedAmount": 921638,
-     "collectedAt": "2026-12-19T09:01:29.723069Z",
-     "sourceCountry": "US"
-    },
-    {
-     "alias": "wells-fargo",
-     "name": "Wells Fargo",
-     "type": "bank",
-     "fee": 0,
-     "rate": 89.5744036742,
-     "receivedAmount": 895744.04,
-     "collectedAt": "2026-12-18T16:46:25Z",
-     "sourceCountry": "US"
     }
    ]
   },
   "books": {
    "usdcInr": {
     "pair": "I-USDC_INR",
-    "fetchedAt": "2026-12-19T09:29:32.347Z",
+    "fetchedAt": "2026-12-20T09:37:23.093Z",
     "bids": [
      [
-      99.39638,
-      2352
+      99.30556,
+      29
      ],
      [
-      99.18252,
-      15
+      99.067,
+      201
      ],
      [
-      99.18244,
-      101
-     ],
-     [
-      99.00001,
+      99.06699,
       200
      ],
      [
-      99,
-      70
+      98.95,
+      3296
      ],
      [
-      98.96277,
-      200
+      98.94337,
+      2349
      ],
      [
       98.66391,
-      3915
+      3837
      ],
      [
       98.59166,
       5
      ],
      [
-      98.39743,
-      652
+      98.5,
+      10
      ],
      [
-      98.39741,
-      3132
+      98.20003,
+      665
      ],
      [
       98.2,
       2
+     ],
+     [
+      97.94896,
+      3131
      ],
      [
       97.6,
@@ -1085,10 +1085,6 @@
      [
       97.52724,
       3555
-     ],
-     [
-      97.39845,
-      3915
      ],
      [
       97.27172,
@@ -1103,6 +1099,10 @@
       540
      ],
      [
+      96.95455,
+      3914
+     ],
+     [
       96.9,
       2
      ],
@@ -1112,10 +1112,6 @@
      ],
      [
       96.43429,
-      4698
-     ],
-     [
-      96.39949,
       4698
      ],
      [
@@ -1147,11 +1143,15 @@
       530
      ],
      [
+      95.96013,
+      4697
+     ],
+     [
       95.68,
       20
      ],
      [
-      95.41274,
+      95.32185,
       90
      ],
      [
@@ -1234,55 +1234,39 @@
    },
    "usdtInr": {
     "pair": "I-USDT_INR",
-    "fetchedAt": "2026-12-19T09:29:32.173Z",
+    "fetchedAt": "2026-12-20T09:37:23.512Z",
     "bids": [
      [
-      99.57,
-      414.1
-     ],
-     [
-      99.46,
-      1975.8
-     ],
-     [
-      99.44,
-      925.19
-     ],
-     [
-      99.4,
-      2114.33
-     ],
-     [
-      99.39,
-      1900
+      99.37,
+      14752.95
      ],
      [
       99.36,
       5000
      ],
      [
+      99.32,
+      424.36
+     ],
+     [
       99.31,
       1900
-     ],
-     [
-      99.25,
-      690.16
-     ],
-     [
-      99.24,
-      1.01
      ],
      [
       99.15,
       626.42
      ],
      [
-      99.1,
-      70.9
+      99.14,
+      707.26
      ],
      [
-      99.06,
-      2550.49
+      99.11,
+      2117.56
+     ],
+     [
+      99.1,
+      70.9
      ],
      [
       99.05,
@@ -1290,19 +1274,19 @@
      ],
      [
       99,
-      6990.48
+      7002.78
      ],
      [
       98.97,
-      2
-     ],
-     [
-      98.94,
-      966.23
+      990.17
      ],
      [
       98.9,
       213.16
+     ],
+     [
+      98.86,
+      2
      ],
      [
       98.85,
@@ -1310,7 +1294,7 @@
      ],
      [
       98.79,
-      939.01
+      2212.08
      ],
      [
       98.7,
@@ -1321,20 +1305,16 @@
       2026.75
      ],
      [
-      98.63,
-      1242.29
-     ],
-     [
       98.6,
       50
      ],
      [
       98.52,
-      3314.08
+      2
      ],
      [
       98.51,
-      22297.05
+      22747.05
      ],
      [
       98.5,
@@ -1354,22 +1334,18 @@
      ],
      [
       98.1,
-      1063.38
+      50
      ],
      [
       98.02,
       2131.76
      ],
      [
-      98.01,
-      683.12
-     ],
-     [
       98,
       172.71
      ],
      [
-      97.52,
+      97.56,
       50
      ],
      [
@@ -1390,7 +1366,7 @@
      ],
      [
       97,
-      50776.71
+      30279.09
      ],
      [
       96.5,
@@ -1401,16 +1377,16 @@
       10.31
      ],
      [
+      96.4,
+      1500
+     ],
+     [
       96.38,
       1070.21
      ],
      [
       96.28,
       2077.27
-     ],
-     [
-      96.2,
-      1500
      ],
      [
       96.18,
@@ -1435,104 +1411,148 @@
      [
       95.44,
       15000
+     ],
+     [
+      95.2,
+      3.15
+     ],
+     [
+      95,
+      5528.16
+     ],
+     [
+      94.8,
+      2
+     ],
+     [
+      94.51,
+      15000
+     ],
+     [
+      94.5,
+      527.9
+     ],
+     [
+      94.34,
+      305.84
      ]
     ]
    },
    "usdcUsdt": {
     "pair": "B-USDC_USDT",
-    "fetchedAt": "2026-12-19T09:29:33.437Z",
+    "fetchedAt": "2026-12-20T09:37:24.437Z",
     "bids": [
      [
+      1.00061,
+      1601874
+     ],
+     [
+      1.0006,
+      759535
+     ],
+     [
+      1.00059,
+      1533236
+     ],
+     [
+      1.00058,
+      2963548
+     ],
+     [
+      1.00057,
+      805763
+     ],
+     [
       1.00056,
-      321745
+      681184
      ],
      [
       1.00055,
-      1382269
+      820967
      ],
      [
       1.00054,
-      839717
+      599876
      ],
      [
       1.00053,
-      1985829
+      714591
      ],
      [
       1.00052,
-      1195247
+      1489586
      ],
      [
       1.00051,
-      447478
+      916713
      ],
      [
       1.0005,
-      1151408
+      2528095
      ],
      [
       1.00049,
-      454390
+      724581
      ],
      [
       1.00048,
-      384226
+      927731
      ],
      [
       1.00047,
-      390812
+      761475
      ],
      [
       1.00046,
-      8131
+      603802
      ],
      [
       1.00045,
-      353630
+      753405
      ],
      [
       1.00044,
-      352977
+      951369
      ],
      [
       1.00043,
-      8380
+      402118
      ],
      [
       1.00042,
-      366088
+      962999
      ],
      [
       1.00041,
-      396962
+      796962
      ],
      [
       1.0004,
-      686367
+      1261882
      ],
      [
       1.00039,
-      376163
+      374994
      ],
      [
       1.00038,
-      451383
+      458916
      ],
      [
       1.00037,
-      391574
+      391059
      ],
      [
       1.00036,
-      1110
+      1122
      ],
      [
       1.00035,
-      398933
+      401152
      ],
      [
       1.00034,
-      404752
+      404764
      ],
      [
       1.00033,
@@ -1540,27 +1560,27 @@
      ],
      [
       1.00032,
-      411875
+      411897
      ],
      [
       1.00031,
-      432266
+      421496
      ],
      [
       1.0003,
-      1011266
+      1125429
      ],
      [
       1.00029,
-      428287
+      428270
      ],
      [
       1.00028,
-      436175
+      441171
      ],
      [
       1.00027,
-      445265
+      445257
      ],
      [
       1.00026,
@@ -1568,7 +1588,7 @@
      ],
      [
       1.00025,
-      489734
+      490043
      ],
      [
       1.00024,
@@ -1580,15 +1600,15 @@
      ],
      [
       1.00022,
-      471158
+      471660
      ],
      [
       1.00021,
-      3460816
+      880554
      ],
      [
       1.0002,
-      1133221
+      1140824
      ],
      [
       1.00019,
@@ -1596,15 +1616,15 @@
      ],
      [
       1.00018,
-      506839
+      506834
      ],
      [
       1.00017,
-      503028
+      503953
      ],
      [
       1.00016,
-      7475
+      7420
      ],
      [
       1.00015,
@@ -1612,35 +1632,15 @@
      ],
      [
       1.00014,
-      573209
+      556119
      ],
      [
       1.00013,
-      719262
+      717015
      ],
      [
       1.00012,
-      1440424
-     ],
-     [
-      1.00011,
-      535788
-     ],
-     [
-      1.0001,
-      75791
-     ],
-     [
-      1.00009,
-      546823
-     ],
-     [
-      1.00008,
-      549756
-     ],
-     [
-      1.00007,
-      554374
+      1440440
      ]
     ]
    }
@@ -1648,14 +1648,14 @@
   "chainFees": {
    "base": {
     "network": "base",
-    "feeUsd": 0.0006134328142825306,
-    "fetchedAt": "2026-12-19T09:29:33.630Z",
-    "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006"
+    "feeUsd": 0.0006089324571985954,
+    "fetchedAt": "2026-12-20T09:37:25.550Z",
+    "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006"
    },
    "solana": {
     "network": "solana",
-    "feeUsd": 0.00030125000000000003,
-    "fetchedAt": "2026-12-19T09:29:33.469Z",
+    "feeUsd": 0.0002993,
+    "fetchedAt": "2026-12-20T09:37:25.027Z",
     "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003"
    }
   },
@@ -1683,7 +1683,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 100,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -1694,9 +1694,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 9237.600366666666,
-    "receivedInr": 9553.12832627787,
-    "lossInr": -315.527959611205,
-    "lossBps": -341.56918148328754,
+    "receivedInr": 9535.639106959607,
+    "lossInr": -298.03874029294093,
+    "lossBps": -322.6365381299629,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -1736,10 +1736,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271104226587,
-      "balanceInrAfter": 9237.572538395561,
+      "inr": 0.02764813789690379,
+      "balanceInrAfter": 9237.572718528769,
       "asset": "USDC",
-      "qtyAfter": 99.99969875
+      "qtyAfter": 99.9997007
      },
      {
       "id": "exchange-deposit",
@@ -1751,9 +1751,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 9237.572538395561,
+      "balanceInrAfter": 9237.572718528769,
       "asset": "USDC",
-      "qtyAfter": 99.99969875
+      "qtyAfter": 99.9997007
      },
      {
       "id": "sell-for-inr",
@@ -1764,11 +1764,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -702.0355184449618,
-      "balanceInrAfter": 9939.608056840523,
+      "detail": "USDC/INR book, average ₹99.1362 vs mid ₹92.3760 across 2 price levels",
+      "inr": -676.0158707181326,
+      "balanceInrAfter": 9913.588589246901,
       "asset": "INR",
-      "qtyAfter": 9939.608056840523
+      "qtyAfter": 9913.588589246901
      },
      {
       "id": "trade-fee",
@@ -1778,11 +1778,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹9,940",
-      "inr": 49.69804028420185,
-      "balanceInrAfter": 9889.910016556321,
+      "detail": "0.5% taker fee on ₹9,914",
+      "inr": 49.567942946234325,
+      "balanceInrAfter": 9864.020646300667,
       "asset": "INR",
-      "qtyAfter": 9889.910016556321
+      "qtyAfter": 9864.020646300667
      },
      {
       "id": "trade-fee-gst",
@@ -1793,10 +1793,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 8.945647251155606,
-      "balanceInrAfter": 9880.964369305166,
+      "inr": 8.922229730322215,
+      "balanceInrAfter": 9855.098416570345,
       "asset": "INR",
-      "qtyAfter": 9880.964369305166
+      "qtyAfter": 9855.098416570345
      },
      {
       "id": "tds",
@@ -1806,11 +1806,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹9,881 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 98.80964369305184,
-      "balanceInrAfter": 9782.154725612114,
+      "detail": "1% of ₹9,855 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 98.550984165704,
+      "balanceInrAfter": 9756.54743240464,
       "asset": "INR",
-      "qtyAfter": 9782.154725612114
+      "qtyAfter": 9756.54743240464
      },
      {
       "id": "inr-withdrawal",
@@ -1822,9 +1822,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 9772.154725612114,
+      "balanceInrAfter": 9746.54743240464,
       "asset": "INR",
-      "qtyAfter": 9772.154725612114
+      "qtyAfter": 9746.54743240464
      },
      {
       "id": "vda-tax",
@@ -1834,11 +1834,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹702 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 219.02639933424325,
-      "balanceInrAfter": 9553.12832627787,
+      "detail": "31.2% of ₹676 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 210.90832544503428,
+      "balanceInrAfter": 9535.639106959607,
       "asset": "INR",
-      "qtyAfter": 9553.12832627787
+      "qtyAfter": 9535.639106959607
      }
     ],
     "hasModeled": true
@@ -1849,7 +1849,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 100,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -1860,9 +1860,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 9237.600366666666,
-    "receivedInr": 9553.107469290546,
-    "lossInr": -315.5071026238802,
-    "lossBps": -341.5466031225695,
+    "receivedInr": 9535.618488913378,
+    "lossInr": -298.01812224671266,
+    "lossBps": -322.61421843067967,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -1901,11 +1901,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.056666471900825854,
-      "balanceInrAfter": 9237.543700194765,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.05625074689851317,
+      "balanceInrAfter": 9237.544115919767,
       "asset": "USDC",
-      "qtyAfter": 99.99938656718572
+      "qtyAfter": 99.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -1917,9 +1917,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 9237.543700194765,
+      "balanceInrAfter": 9237.544115919767,
       "asset": "USDC",
-      "qtyAfter": 99.99938656718572
+      "qtyAfter": 99.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -1930,11 +1930,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -702.0333268041231,
-      "balanceInrAfter": 9939.577026998888,
+      "detail": "USDC/INR book, average ₹99.1362 vs mid ₹92.3760 across 2 price levels",
+      "inr": -676.0137989684954,
+      "balanceInrAfter": 9913.557914888263,
       "asset": "INR",
-      "qtyAfter": 9939.577026998888
+      "qtyAfter": 9913.557914888263
      },
      {
       "id": "trade-fee",
@@ -1944,11 +1944,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹9,940",
-      "inr": 49.69788513499407,
-      "balanceInrAfter": 9889.879141863894,
+      "detail": "0.5% taker fee on ₹9,914",
+      "inr": 49.56778957444112,
+      "balanceInrAfter": 9863.990125313821,
       "asset": "INR",
-      "qtyAfter": 9889.879141863894
+      "qtyAfter": 9863.990125313821
      },
      {
       "id": "trade-fee-gst",
@@ -1959,10 +1959,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 8.945619324298605,
-      "balanceInrAfter": 9880.933522539595,
+      "inr": 8.922202123399984,
+      "balanceInrAfter": 9855.067923190421,
       "asset": "INR",
-      "qtyAfter": 9880.933522539595
+      "qtyAfter": 9855.067923190421
      },
      {
       "id": "tds",
@@ -1972,11 +1972,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹9,881 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 98.80933522539635,
-      "balanceInrAfter": 9782.124187314199,
+      "detail": "1% of ₹9,855 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 98.55067923190472,
+      "balanceInrAfter": 9756.517243958517,
       "asset": "INR",
-      "qtyAfter": 9782.124187314199
+      "qtyAfter": 9756.517243958517
      },
      {
       "id": "inr-withdrawal",
@@ -1988,9 +1988,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 9772.124187314199,
+      "balanceInrAfter": 9746.517243958517,
       "asset": "INR",
-      "qtyAfter": 9772.124187314199
+      "qtyAfter": 9746.517243958517
      },
      {
       "id": "vda-tax",
@@ -2000,11 +2000,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹702 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 219.01671802365308,
-      "balanceInrAfter": 9553.107469290546,
+      "detail": "31.2% of ₹676 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 210.8987550451384,
+      "balanceInrAfter": 9535.618488913378,
       "asset": "INR",
-      "qtyAfter": 9553.107469290546
+      "qtyAfter": 9535.618488913378
      }
     ],
     "hasModeled": true
@@ -2015,7 +2015,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 100,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 9237.600366666666,
@@ -2031,7 +2031,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362999943,
       "balanceInrAfter": 9146.148123036666,
       "asset": "USD",
@@ -2061,7 +2061,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 100,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -2079,7 +2079,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$1.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$1.99 charged on send (quote collected 2026-12-20)",
       "inr": 183.82824729666572,
       "balanceInrAfter": 9053.77211937,
       "asset": "USD",
@@ -2157,7 +2157,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 100,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -2175,7 +2175,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$3.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$3.99 charged on send (quote collected 2026-12-20)",
       "inr": 368.5802546299983,
       "balanceInrAfter": 8869.020112036667,
       "asset": "USD",
@@ -2205,7 +2205,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 100,
-    "quoteCollectedAt": "2026-12-19T09:29:25Z",
+    "quoteCollectedAt": "2026-12-20T09:37:17Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -2223,7 +2223,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$7.50 charged on send (quote collected 2026-12-19)",
+      "detail": "$7.50 charged on send (quote collected 2026-12-20)",
       "inr": 692.8200274999999,
       "balanceInrAfter": 8544.780339166666,
       "asset": "USD",
@@ -2303,7 +2303,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 200,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -2314,9 +2314,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 18475.20073333333,
-    "receivedInr": 19116.27677911987,
-    "lossInr": -641.0760457865399,
-    "lossBps": -346.99273639278925,
+    "receivedInr": 19076.64798665961,
+    "lossInr": -601.4472533262779,
+    "lossBps": -325.543014123324,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -2356,10 +2356,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271104226587,
-      "balanceInrAfter": 18475.172905062227,
+      "inr": 0.02764813789690379,
+      "balanceInrAfter": 18475.173085195434,
       "asset": "USDC",
-      "qtyAfter": 199.99969875
+      "qtyAfter": 199.9997007
      },
      {
       "id": "exchange-deposit",
@@ -2371,9 +2371,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 18475.172905062227,
+      "balanceInrAfter": 18475.173085195434,
       "asset": "USDC",
-      "qtyAfter": 199.99969875
+      "qtyAfter": 199.9997007
      },
      {
       "id": "sell-for-inr",
@@ -2384,11 +2384,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -1404.0731517782951,
-      "balanceInrAfter": 19879.246056840522,
+      "detail": "USDC/INR book, average ₹99.1016 vs mid ₹92.3760 across 2 price levels",
+      "inr": -1345.115504051464,
+      "balanceInrAfter": 19820.2885892469,
       "asset": "INR",
-      "qtyAfter": 19879.246056840522
+      "qtyAfter": 19820.2885892469
      },
      {
       "id": "trade-fee",
@@ -2398,11 +2398,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹19,879",
-      "inr": 99.39623028420101,
-      "balanceInrAfter": 19779.84982655632,
+      "detail": "0.5% taker fee on ₹19,820",
+      "inr": 99.10144294623387,
+      "balanceInrAfter": 19721.187146300665,
       "asset": "INR",
-      "qtyAfter": 19779.84982655632
+      "qtyAfter": 19721.187146300665
      },
      {
       "id": "trade-fee-gst",
@@ -2413,10 +2413,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 17.891321451155818,
-      "balanceInrAfter": 19761.958505105165,
+      "inr": 17.838259730320715,
+      "balanceInrAfter": 19703.348886570344,
       "asset": "INR",
-      "qtyAfter": 19761.958505105165
+      "qtyAfter": 19703.348886570344
      },
      {
       "id": "tds",
@@ -2426,11 +2426,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹19,762 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 197.61958505105213,
-      "balanceInrAfter": 19564.338920054113,
+      "detail": "1% of ₹19,703 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 197.03348886570166,
+      "balanceInrAfter": 19506.315397704642,
       "asset": "INR",
-      "qtyAfter": 19564.338920054113
+      "qtyAfter": 19506.315397704642
      },
      {
       "id": "inr-withdrawal",
@@ -2442,9 +2442,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 19554.338920054113,
+      "balanceInrAfter": 19496.315397704642,
       "asset": "INR",
-      "qtyAfter": 19554.338920054113
+      "qtyAfter": 19496.315397704642
      },
      {
       "id": "vda-tax",
@@ -2454,11 +2454,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹1,404 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 438.06214093424205,
-      "balanceInrAfter": 19116.27677911987,
+      "detail": "31.2% of ₹1,345 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 419.6674110450331,
+      "balanceInrAfter": 19076.64798665961,
       "asset": "INR",
-      "qtyAfter": 19116.27677911987
+      "qtyAfter": 19076.64798665961
      }
     ],
     "hasModeled": true
@@ -2469,7 +2469,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 200,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -2480,9 +2480,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 18475.20073333333,
-    "receivedInr": 19116.255922132543,
-    "lossInr": -641.0551887992115,
-    "lossBps": -346.98144721242824,
+    "receivedInr": 19076.62736861338,
+    "lossInr": -601.4266352800478,
+    "lossBps": -325.5318542736814,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -2521,11 +2521,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.056666471900825854,
-      "balanceInrAfter": 18475.14406686143,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.05625074689669418,
+      "balanceInrAfter": 18475.144482586435,
       "asset": "USDC",
-      "qtyAfter": 199.99938656718572
+      "qtyAfter": 199.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -2537,9 +2537,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 18475.14406686143,
+      "balanceInrAfter": 18475.144482586435,
       "asset": "USDC",
-      "qtyAfter": 199.99938656718572
+      "qtyAfter": 199.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -2550,11 +2550,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -1404.0709601374547,
-      "balanceInrAfter": 19879.215026998885,
+      "detail": "USDC/INR book, average ₹99.1016 vs mid ₹92.3760 across 2 price levels",
+      "inr": -1345.1134323018305,
+      "balanceInrAfter": 19820.257914888265,
       "asset": "INR",
-      "qtyAfter": 19879.215026998885
+      "qtyAfter": 19820.257914888265
      },
      {
       "id": "trade-fee",
@@ -2564,11 +2564,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹19,879",
-      "inr": 99.39607513499504,
-      "balanceInrAfter": 19779.81895186389,
+      "detail": "0.5% taker fee on ₹19,820",
+      "inr": 99.10128957444249,
+      "balanceInrAfter": 19721.156625313823,
       "asset": "INR",
-      "qtyAfter": 19779.81895186389
+      "qtyAfter": 19721.156625313823
      },
      {
       "id": "trade-fee-gst",
@@ -2579,10 +2579,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 17.891293524298817,
-      "balanceInrAfter": 19761.92765833959,
+      "inr": 17.838232123398484,
+      "balanceInrAfter": 19703.318393190424,
       "asset": "INR",
-      "qtyAfter": 19761.92765833959
+      "qtyAfter": 19703.318393190424
      },
      {
       "id": "tds",
@@ -2592,11 +2592,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹19,762 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 197.61927658339482,
-      "balanceInrAfter": 19564.308381756196,
+      "detail": "1% of ₹19,703 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 197.0331839319042,
+      "balanceInrAfter": 19506.28520925852,
       "asset": "INR",
-      "qtyAfter": 19564.308381756196
+      "qtyAfter": 19506.28520925852
      },
      {
       "id": "inr-withdrawal",
@@ -2608,9 +2608,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 19554.308381756196,
+      "balanceInrAfter": 19496.28520925852,
       "asset": "INR",
-      "qtyAfter": 19554.308381756196
+      "qtyAfter": 19496.28520925852
      },
      {
       "id": "vda-tax",
@@ -2620,11 +2620,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹1,404 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 438.0524596236537,
-      "balanceInrAfter": 19116.255922132543,
+      "detail": "31.2% of ₹1,345 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 419.6578406451408,
+      "balanceInrAfter": 19076.62736861338,
       "asset": "INR",
-      "qtyAfter": 19116.255922132543
+      "qtyAfter": 19076.62736861338
      }
     ],
     "hasModeled": true
@@ -2635,7 +2635,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 200,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 18475.20073333333,
@@ -2651,7 +2651,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362999943,
       "balanceInrAfter": 18383.748489703332,
       "asset": "USD",
@@ -2681,7 +2681,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 200,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -2699,7 +2699,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$1.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$1.99 charged on send (quote collected 2026-12-20)",
       "inr": 183.82824729666754,
       "balanceInrAfter": 18291.372486036664,
       "asset": "USD",
@@ -2729,7 +2729,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 200,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -2747,7 +2747,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$3.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$3.99 charged on send (quote collected 2026-12-20)",
       "inr": 368.5802546300001,
       "balanceInrAfter": 18106.62047870333,
       "asset": "USD",
@@ -2825,7 +2825,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 200,
-    "quoteCollectedAt": "2026-12-19T09:29:26Z",
+    "quoteCollectedAt": "2026-12-20T09:37:17Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -2843,7 +2843,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$7.92 charged on send (quote collected 2026-12-19)",
+      "detail": "$7.92 charged on send (quote collected 2026-12-20)",
       "inr": 731.6179490399991,
       "balanceInrAfter": 17743.582784293332,
       "asset": "USD",
@@ -2971,7 +2971,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 300,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -2982,9 +2982,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 27712.801099999997,
-    "receivedInr": 28679.425231961868,
-    "lossInr": -966.6241319618712,
-    "lossBps": -348.80058802928846,
+    "receivedInr": 28617.656395850317,
+    "lossInr": -904.8552958503205,
+    "lossBps": -326.51166967395466,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -3024,10 +3024,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271104226587,
-      "balanceInrAfter": 27712.773271728893,
+      "inr": 0.02764813789690379,
+      "balanceInrAfter": 27712.7734518621,
       "asset": "USDC",
-      "qtyAfter": 299.99969875
+      "qtyAfter": 299.9997007
      },
      {
       "id": "exchange-deposit",
@@ -3039,9 +3039,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 27712.773271728893,
+      "balanceInrAfter": 27712.7734518621,
       "asset": "USDC",
-      "qtyAfter": 299.99969875
+      "qtyAfter": 299.9997007
      },
      {
       "id": "sell-for-inr",
@@ -3052,11 +3052,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -2106.1107851116285,
-      "balanceInrAfter": 29818.88405684052,
+      "detail": "USDC/INR book, average ₹99.0901 vs mid ₹92.3760 across 3 price levels",
+      "inr": -2014.214437387789,
+      "balanceInrAfter": 29726.98788924989,
       "asset": "INR",
-      "qtyAfter": 29818.88405684052
+      "qtyAfter": 29726.98788924989
      },
      {
       "id": "trade-fee",
@@ -3066,11 +3066,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹29,819",
-      "inr": 149.0944202842038,
-      "balanceInrAfter": 29669.789636556317,
+      "detail": "0.5% taker fee on ₹29,727",
+      "inr": 148.6349394462486,
+      "balanceInrAfter": 29578.35294980364,
       "asset": "INR",
-      "qtyAfter": 29669.789636556317
+      "qtyAfter": 29578.35294980364
      },
      {
       "id": "trade-fee-gst",
@@ -3081,10 +3081,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 26.83699565115603,
-      "balanceInrAfter": 29642.95264090516,
+      "inr": 26.754289100324968,
+      "balanceInrAfter": 29551.598660703316,
       "asset": "INR",
-      "qtyAfter": 29642.95264090516
+      "qtyAfter": 29551.598660703316
      },
      {
       "id": "tds",
@@ -3094,11 +3094,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹29,643 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 296.4295264090506,
-      "balanceInrAfter": 29346.52311449611,
+      "detail": "1% of ₹29,552 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 295.51598660703166,
+      "balanceInrAfter": 29256.082674096284,
       "asset": "INR",
-      "qtyAfter": 29346.52311449611
+      "qtyAfter": 29256.082674096284
      },
      {
       "id": "inr-withdrawal",
@@ -3110,9 +3110,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 29336.52311449611,
+      "balanceInrAfter": 29246.082674096284,
       "asset": "INR",
-      "qtyAfter": 29336.52311449611
+      "qtyAfter": 29246.082674096284
      },
      {
       "id": "vda-tax",
@@ -3122,11 +3122,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹2,106 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 657.0978825342427,
-      "balanceInrAfter": 28679.425231961868,
+      "detail": "31.2% of ₹2,014 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 628.4262782459664,
+      "balanceInrAfter": 28617.656395850317,
       "asset": "INR",
-      "qtyAfter": 28679.425231961868
+      "qtyAfter": 28617.656395850317
      }
     ],
     "hasModeled": true
@@ -3137,7 +3137,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 300,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -3148,9 +3148,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 27712.801099999997,
-    "receivedInr": 28679.40437497454,
-    "lossInr": -966.6032749745427,
-    "lossBps": -348.7930619090478,
+    "receivedInr": 28617.635777806165,
+    "lossInr": -904.8346778061677,
+    "lossBps": -326.5042297749424,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -3189,11 +3189,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.056666471900825854,
-      "balanceInrAfter": 27712.744433528096,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.05625074690033216,
+      "balanceInrAfter": 27712.744849253097,
       "asset": "USDC",
-      "qtyAfter": 299.9993865671857
+      "qtyAfter": 299.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -3205,9 +3205,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 27712.744433528096,
+      "balanceInrAfter": 27712.744849253097,
       "asset": "USDC",
-      "qtyAfter": 299.9993865671857
+      "qtyAfter": 299.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -3218,11 +3218,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -2106.108593470788,
-      "balanceInrAfter": 29818.853026998884,
+      "detail": "USDC/INR book, average ₹99.0901 vs mid ₹92.3760 across 3 price levels",
+      "inr": -2014.2123656412477,
+      "balanceInrAfter": 29726.957214894344,
       "asset": "INR",
-      "qtyAfter": 29818.853026998884
+      "qtyAfter": 29726.957214894344
      },
      {
       "id": "trade-fee",
@@ -3232,11 +3232,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹29,819",
-      "inr": 149.0942651349942,
-      "balanceInrAfter": 29669.75876186389,
+      "detail": "0.5% taker fee on ₹29,727",
+      "inr": 148.63478607447178,
+      "balanceInrAfter": 29578.322428819873,
       "asset": "INR",
-      "qtyAfter": 29669.75876186389
+      "qtyAfter": 29578.322428819873
      },
      {
       "id": "trade-fee-gst",
@@ -3247,10 +3247,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 26.83696772429903,
-      "balanceInrAfter": 29642.92179413959,
+      "inr": 26.754261493406375,
+      "balanceInrAfter": 29551.568167326466,
       "asset": "INR",
-      "qtyAfter": 29642.92179413959
+      "qtyAfter": 29551.568167326466
      },
      {
       "id": "tds",
@@ -3260,11 +3260,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹29,643 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 296.4292179413969,
-      "balanceInrAfter": 29346.492576198194,
+      "detail": "1% of ₹29,552 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 295.5156816732633,
+      "balanceInrAfter": 29256.052485653203,
       "asset": "INR",
-      "qtyAfter": 29346.492576198194
+      "qtyAfter": 29256.052485653203
      },
      {
       "id": "inr-withdrawal",
@@ -3276,9 +3276,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 29336.492576198194,
+      "balanceInrAfter": 29246.052485653203,
       "asset": "INR",
-      "qtyAfter": 29336.492576198194
+      "qtyAfter": 29246.052485653203
      },
      {
       "id": "vda-tax",
@@ -3288,11 +3288,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹2,106 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 657.0882012236543,
-      "balanceInrAfter": 28679.40437497454,
+      "detail": "31.2% of ₹2,014 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 628.4167078470382,
+      "balanceInrAfter": 28617.635777806165,
       "asset": "INR",
-      "qtyAfter": 28679.40437497454
+      "qtyAfter": 28617.635777806165
      }
     ],
     "hasModeled": true
@@ -3303,7 +3303,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 300,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 27712.801099999997,
@@ -3319,7 +3319,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362999943,
       "balanceInrAfter": 27621.348856369998,
       "asset": "USD",
@@ -3349,7 +3349,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 300,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -3367,7 +3367,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$1.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$1.99 charged on send (quote collected 2026-12-20)",
       "inr": 183.82824729666754,
       "balanceInrAfter": 27528.97285270333,
       "asset": "USD",
@@ -3397,7 +3397,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 300,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -3415,7 +3415,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$3.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$3.99 charged on send (quote collected 2026-12-20)",
       "inr": 368.5802546300001,
       "balanceInrAfter": 27344.220845369997,
       "asset": "USD",
@@ -3445,7 +3445,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 300,
-    "quoteCollectedAt": "2026-12-19T09:29:26Z",
+    "quoteCollectedAt": "2026-12-20T09:37:18Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -3463,7 +3463,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$8.34 charged on send (quote collected 2026-12-19)",
+      "detail": "$8.34 charged on send (quote collected 2026-12-20)",
       "inr": 770.4158705799964,
       "balanceInrAfter": 26942.38522942,
       "asset": "USD",
@@ -3639,7 +3639,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 500,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -3650,9 +3650,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 46188.00183333333,
-    "receivedInr": 47805.72213764586,
-    "lossInr": -1617.7203043125337,
-    "lossBps": -350.2468693384879,
+    "receivedInr": 47694.16832276933,
+    "lossInr": -1506.1664894360001,
+    "lossBps": -326.0947496431893,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -3692,10 +3692,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.02782827110058861,
-      "balanceInrAfter": 46187.97400506223,
+      "inr": 0.02764813789690379,
+      "balanceInrAfter": 46187.97418519543,
       "asset": "USDC",
-      "qtyAfter": 499.99969875
+      "qtyAfter": 499.9997007
      },
      {
       "id": "exchange-deposit",
@@ -3707,9 +3707,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 46187.97400506223,
+      "balanceInrAfter": 46187.97418519543,
       "asset": "USDC",
-      "qtyAfter": 499.99969875
+      "qtyAfter": 499.9997007
      },
      {
       "id": "sell-for-inr",
@@ -3720,11 +3720,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -3510.1860517782916,
-      "balanceInrAfter": 49698.16005684052,
+      "detail": "USDC/INR book, average ₹99.0645 vs mid ₹92.3760 across 4 price levels",
+      "inr": -3344.222439069563,
+      "balanceInrAfter": 49532.196624264994,
       "asset": "INR",
-      "qtyAfter": 49698.16005684052
+      "qtyAfter": 49532.196624264994
      },
      {
       "id": "trade-fee",
@@ -3734,11 +3734,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹49,698",
-      "inr": 248.49080028420576,
-      "balanceInrAfter": 49449.66925655631,
+      "detail": "0.5% taker fee on ₹49,532",
+      "inr": 247.66098312132817,
+      "balanceInrAfter": 49284.535641143666,
       "asset": "INR",
-      "qtyAfter": 49449.66925655631
+      "qtyAfter": 49284.535641143666
      },
      {
       "id": "trade-fee-gst",
@@ -3749,10 +3749,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 44.72834405116009,
-      "balanceInrAfter": 49404.94091250515,
+      "inr": 44.578976961835,
+      "balanceInrAfter": 49239.95666418183,
       "asset": "INR",
-      "qtyAfter": 49404.94091250515
+      "qtyAfter": 49239.95666418183
      },
      {
       "id": "tds",
@@ -3762,11 +3762,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹49,405 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 494.04940912505117,
-      "balanceInrAfter": 48910.8915033801,
+      "detail": "1% of ₹49,240 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 492.39956664181955,
+      "balanceInrAfter": 48747.55709754001,
       "asset": "INR",
-      "qtyAfter": 48910.8915033801
+      "qtyAfter": 48747.55709754001
      },
      {
       "id": "inr-withdrawal",
@@ -3778,9 +3778,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 48900.8915033801,
+      "balanceInrAfter": 48737.55709754001,
       "asset": "INR",
-      "qtyAfter": 48900.8915033801
+      "qtyAfter": 48737.55709754001
      },
      {
       "id": "vda-tax",
@@ -3790,11 +3790,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹3,510 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 1095.1693657342403,
-      "balanceInrAfter": 47805.72213764586,
+      "detail": "31.2% of ₹3,344 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 1043.388774770683,
+      "balanceInrAfter": 47694.16832276933,
       "asset": "INR",
-      "qtyAfter": 47805.72213764586
+      "qtyAfter": 47694.16832276933
      }
     ],
     "hasModeled": true
@@ -3805,7 +3805,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 500,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -3816,9 +3816,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 46188.00183333333,
-    "receivedInr": 47805.70128065854,
-    "lossInr": -1617.6994473252125,
-    "lossBps": -350.2423536663451,
+    "receivedInr": 47694.147729073404,
+    "lossInr": -1506.1458957400755,
+    "lossBps": -326.0902909753303,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -3857,11 +3857,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.056666471900825854,
-      "balanceInrAfter": 46187.94516686143,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.05625074690033216,
+      "balanceInrAfter": 46187.94558258643,
       "asset": "USDC",
-      "qtyAfter": 499.9993865671857
+      "qtyAfter": 499.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -3873,9 +3873,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 46187.94516686143,
+      "balanceInrAfter": 46187.94558258643,
       "asset": "USDC",
-      "qtyAfter": 499.9993865671857
+      "qtyAfter": 499.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -3886,11 +3886,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -3510.1838601374548,
-      "balanceInrAfter": 49698.12902699888,
+      "detail": "USDC/INR book, average ₹99.0645 vs mid ₹92.3760 across 4 price levels",
+      "inr": -3344.220403546926,
+      "balanceInrAfter": 49532.165986133354,
       "asset": "INR",
-      "qtyAfter": 49698.12902699888
+      "qtyAfter": 49532.165986133354
      },
      {
       "id": "trade-fee",
@@ -3900,11 +3900,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹49,698",
-      "inr": 248.49064513499616,
-      "balanceInrAfter": 49449.638381863886,
+      "detail": "0.5% taker fee on ₹49,532",
+      "inr": 247.66082993066811,
+      "balanceInrAfter": 49284.505156202686,
       "asset": "INR",
-      "qtyAfter": 49449.638381863886
+      "qtyAfter": 49284.505156202686
      },
      {
       "id": "trade-fee-gst",
@@ -3915,10 +3915,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 44.728316124295816,
-      "balanceInrAfter": 49404.91006573959,
+      "inr": 44.57894938751997,
+      "balanceInrAfter": 49239.926206815166,
       "asset": "INR",
-      "qtyAfter": 49404.91006573959
+      "qtyAfter": 49239.926206815166
      },
      {
       "id": "tds",
@@ -3928,11 +3928,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹49,405 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 494.04910065739386,
-      "balanceInrAfter": 48910.860965082196,
+      "detail": "1% of ₹49,240 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 492.3992620681529,
+      "balanceInrAfter": 48747.52694474701,
       "asset": "INR",
-      "qtyAfter": 48910.860965082196
+      "qtyAfter": 48747.52694474701
      },
      {
       "id": "inr-withdrawal",
@@ -3944,9 +3944,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 48900.860965082196,
+      "balanceInrAfter": 48737.52694474701,
       "asset": "INR",
-      "qtyAfter": 48900.860965082196
+      "qtyAfter": 48737.52694474701
      },
      {
       "id": "vda-tax",
@@ -3956,11 +3956,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹3,510 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 1095.1596844236556,
-      "balanceInrAfter": 47805.70128065854,
+      "detail": "31.2% of ₹3,344 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 1043.379215673609,
+      "balanceInrAfter": 47694.147729073404,
       "asset": "INR",
-      "qtyAfter": 47805.70128065854
+      "qtyAfter": 47694.147729073404
      }
     ],
     "hasModeled": true
@@ -3971,7 +3971,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 500,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 46188.00183333333,
@@ -3987,7 +3987,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362999579,
       "balanceInrAfter": 46096.54958970333,
       "asset": "USD",
@@ -4017,7 +4017,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 500,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -4035,7 +4035,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 46188.00183333333,
       "asset": "USD",
@@ -4065,7 +4065,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 500,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -4083,7 +4083,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$3.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$3.99 charged on send (quote collected 2026-12-20)",
       "inr": 368.5802546299965,
       "balanceInrAfter": 45819.42157870333,
       "asset": "USD",
@@ -4113,7 +4113,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 500,
-    "quoteCollectedAt": "2026-12-19T09:29:27Z",
+    "quoteCollectedAt": "2026-12-20T09:37:18Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -4131,7 +4131,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$9.18 charged on send (quote collected 2026-12-19)",
+      "detail": "$9.18 charged on send (quote collected 2026-12-20)",
       "inr": 848.0117136599947,
       "balanceInrAfter": 45339.99011967333,
       "asset": "USD",
@@ -4307,7 +4307,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 750,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -4318,9 +4318,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 69282.00275,
-    "receivedInr": 71713.59326975087,
-    "lossInr": -2431.590519750869,
-    "lossBps": -350.97000999308864,
+    "receivedInr": 71527.02987126933,
+    "lossInr": -2245.0271212693333,
+    "lossBps": -324.0418914231421,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -4360,10 +4360,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271107864566,
-      "balanceInrAfter": 69281.97492172889,
+      "inr": 0.027648137911455706,
+      "balanceInrAfter": 69281.97510186209,
       "asset": "USDC",
-      "qtyAfter": 749.99969875
+      "qtyAfter": 749.9997007
      },
      {
       "id": "exchange-deposit",
@@ -4375,9 +4375,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 69281.97492172889,
+      "balanceInrAfter": 69281.97510186209,
       "asset": "USDC",
-      "qtyAfter": 749.99969875
+      "qtyAfter": 749.9997007
      },
      {
       "id": "sell-for-inr",
@@ -4388,11 +4388,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -5265.280135111621,
-      "balanceInrAfter": 74547.25505684051,
+      "detail": "USDC/INR book, average ₹99.0263 vs mid ₹92.3760 across 4 price levels",
+      "inr": -4987.721522402906,
+      "balanceInrAfter": 74269.696624265,
       "asset": "INR",
-      "qtyAfter": 74547.25505684051
+      "qtyAfter": 74269.696624265
      },
      {
       "id": "trade-fee",
@@ -4402,11 +4402,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹74,547",
-      "inr": 372.73627528420184,
-      "balanceInrAfter": 74174.51878155631,
+      "detail": "0.5% taker fee on ₹74,270",
+      "inr": 371.3484831213282,
+      "balanceInrAfter": 73898.34814114367,
       "asset": "INR",
-      "qtyAfter": 74174.51878155631
+      "qtyAfter": 73898.34814114367
      },
      {
       "id": "trade-fee-gst",
@@ -4417,10 +4417,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 67.09252955115517,
-      "balanceInrAfter": 74107.42625200516,
+      "inr": 66.84272696184053,
+      "balanceInrAfter": 73831.50541418183,
       "asset": "INR",
-      "qtyAfter": 74107.42625200516
+      "qtyAfter": 73831.50541418183
      },
      {
       "id": "tds",
@@ -4430,11 +4430,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹74,107 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 741.074262520051,
-      "balanceInrAfter": 73366.3519894851,
+      "detail": "1% of ₹73,832 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 738.3150541418145,
+      "balanceInrAfter": 73093.19036004001,
       "asset": "INR",
-      "qtyAfter": 73366.3519894851
+      "qtyAfter": 73093.19036004001
      },
      {
       "id": "inr-withdrawal",
@@ -4446,9 +4446,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 73356.3519894851,
+      "balanceInrAfter": 73083.19036004001,
       "asset": "INR",
-      "qtyAfter": 73356.3519894851
+      "qtyAfter": 73083.19036004001
      },
      {
       "id": "vda-tax",
@@ -4458,11 +4458,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹5,265 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 1642.7587197342364,
-      "balanceInrAfter": 71713.59326975087,
+      "detail": "31.2% of ₹4,988 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 1556.160488770678,
+      "balanceInrAfter": 71527.02987126933,
       "asset": "INR",
-      "qtyAfter": 71713.59326975087
+      "qtyAfter": 71527.02987126933
      }
     ],
     "hasModeled": true
@@ -4473,7 +4473,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 750,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -4484,9 +4484,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 69282.00275,
-    "receivedInr": 71713.57241276355,
-    "lossInr": -2431.569662763548,
-    "lossBps": -350.96699954499337,
+    "receivedInr": 71527.00927757342,
+    "lossInr": -2245.006527573423,
+    "lossBps": -324.03891897790487,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -4525,11 +4525,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647190810181,
-      "balanceInrAfter": 69281.94608352809,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.05625074690033216,
+      "balanceInrAfter": 69281.9464992531,
       "asset": "USDC",
-      "qtyAfter": 749.9993865671858
+      "qtyAfter": 749.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -4541,9 +4541,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 69281.94608352809,
+      "balanceInrAfter": 69281.9464992531,
       "asset": "USDC",
-      "qtyAfter": 749.9993865671858
+      "qtyAfter": 749.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -4554,11 +4554,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -5265.277943470792,
-      "balanceInrAfter": 74547.22402699888,
+      "detail": "USDC/INR book, average ₹99.0263 vs mid ₹92.3760 across 4 price levels",
+      "inr": -4987.719486880262,
+      "balanceInrAfter": 74269.66598613336,
       "asset": "INR",
-      "qtyAfter": 74547.22402699888
+      "qtyAfter": 74269.66598613336
      },
      {
       "id": "trade-fee",
@@ -4568,11 +4568,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹74,547",
-      "inr": 372.7361201349995,
-      "balanceInrAfter": 74174.48790686388,
+      "detail": "0.5% taker fee on ₹74,270",
+      "inr": 371.3483299306681,
+      "balanceInrAfter": 73898.3176562027,
       "asset": "INR",
-      "qtyAfter": 74174.48790686388
+      "qtyAfter": 73898.3176562027
      },
      {
       "id": "trade-fee-gst",
@@ -4583,10 +4583,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 67.09250162429817,
-      "balanceInrAfter": 74107.39540523959,
+      "inr": 66.84269938751822,
+      "balanceInrAfter": 73831.47495681517,
       "asset": "INR",
-      "qtyAfter": 74107.39540523959
+      "qtyAfter": 73831.47495681517
      },
      {
       "id": "tds",
@@ -4596,11 +4596,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹74,107 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 741.0739540523937,
-      "balanceInrAfter": 73366.32145118719,
+      "detail": "1% of ₹73,831 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 738.3147495681478,
+      "balanceInrAfter": 73093.16020724703,
       "asset": "INR",
-      "qtyAfter": 73366.32145118719
+      "qtyAfter": 73093.16020724703
      },
      {
       "id": "inr-withdrawal",
@@ -4612,9 +4612,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 73356.32145118719,
+      "balanceInrAfter": 73083.16020724703,
       "asset": "INR",
-      "qtyAfter": 73356.32145118719
+      "qtyAfter": 73083.16020724703
      },
      {
       "id": "vda-tax",
@@ -4624,11 +4624,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹5,265 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 1642.7490384236444,
-      "balanceInrAfter": 71713.57241276355,
+      "detail": "31.2% of ₹4,988 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 1556.150929673604,
+      "balanceInrAfter": 71527.00927757342,
       "asset": "INR",
-      "qtyAfter": 71713.57241276355
+      "qtyAfter": 71527.00927757342
      }
     ],
     "hasModeled": true
@@ -4639,7 +4639,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 750,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 69282.00275,
@@ -4655,7 +4655,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224363000307,
       "balanceInrAfter": 69190.55050637,
       "asset": "USD",
@@ -4685,7 +4685,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 750,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -4703,7 +4703,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 69282.00275,
       "asset": "USD",
@@ -4733,7 +4733,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 750,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -4751,7 +4751,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$3.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$3.99 charged on send (quote collected 2026-12-20)",
       "inr": 368.58025463001104,
       "balanceInrAfter": 68913.42249536999,
       "asset": "USD",
@@ -4781,7 +4781,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 750,
-    "quoteCollectedAt": "2026-12-19T09:29:27Z",
+    "quoteCollectedAt": "2026-12-20T09:37:19Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -4799,7 +4799,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$10.21 charged on send (quote collected 2026-12-19)",
+      "detail": "$10.21 charged on send (quote collected 2026-12-20)",
       "inr": 943.1589974366798,
       "balanceInrAfter": 68338.84375256332,
       "asset": "USD",
@@ -4975,7 +4975,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 1000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -4986,9 +4986,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 92376.00366666666,
-    "receivedInr": 95621.46440185585,
-    "lossInr": -3245.46073518919,
-    "lossBps": -351.33158032038745,
+    "receivedInr": 95359.89141976932,
+    "lossInr": -2983.8877531026665,
+    "lossBps": -323.0154623131185,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -5028,10 +5028,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.02782827109331265,
-      "balanceInrAfter": 92375.97583839556,
+      "inr": 0.02764813789690379,
+      "balanceInrAfter": 92375.97601852876,
       "asset": "USDC",
-      "qtyAfter": 999.99969875
+      "qtyAfter": 999.9997007
      },
      {
       "id": "exchange-deposit",
@@ -5043,9 +5043,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 92375.97583839556,
+      "balanceInrAfter": 92375.97601852876,
       "asset": "USDC",
-      "qtyAfter": 999.99969875
+      "qtyAfter": 999.9997007
      },
      {
       "id": "sell-for-inr",
@@ -5056,11 +5056,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -7020.374218444951,
-      "balanceInrAfter": 99396.35005684051,
+      "detail": "USDC/INR book, average ₹99.0072 vs mid ₹92.3760 across 4 price levels",
+      "inr": -6631.220605736235,
+      "balanceInrAfter": 99007.196624265,
       "asset": "INR",
-      "qtyAfter": 99396.35005684051
+      "qtyAfter": 99007.196624265
      },
      {
       "id": "trade-fee",
@@ -5070,11 +5070,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹99,396",
-      "inr": 496.9817502842052,
-      "balanceInrAfter": 98899.36830655631,
+      "detail": "0.5% taker fee on ₹99,007",
+      "inr": 495.0359831213282,
+      "balanceInrAfter": 98512.16064114367,
       "asset": "INR",
-      "qtyAfter": 98899.36830655631
+      "qtyAfter": 98512.16064114367
      },
      {
       "id": "trade-fee-gst",
@@ -5085,10 +5085,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 89.45671505115752,
-      "balanceInrAfter": 98809.91159150515,
+      "inr": 89.10647696183878,
+      "balanceInrAfter": 98423.05416418183,
       "asset": "INR",
-      "qtyAfter": 98809.91159150515
+      "qtyAfter": 98423.05416418183
      },
      {
       "id": "tds",
@@ -5098,11 +5098,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹98,810 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 988.0991159150581,
-      "balanceInrAfter": 97821.8124755901,
+      "detail": "1% of ₹98,423 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 984.230541641824,
+      "balanceInrAfter": 97438.82362254,
       "asset": "INR",
-      "qtyAfter": 97821.8124755901
+      "qtyAfter": 97438.82362254
      },
      {
       "id": "inr-withdrawal",
@@ -5114,9 +5114,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 97811.8124755901,
+      "balanceInrAfter": 97428.82362254,
       "asset": "INR",
-      "qtyAfter": 97811.8124755901
+      "qtyAfter": 97428.82362254
      },
      {
       "id": "vda-tax",
@@ -5126,11 +5126,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹7,020 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 2190.348073734247,
-      "balanceInrAfter": 95621.46440185585,
+      "detail": "31.2% of ₹6,631 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 2068.9322027706803,
+      "balanceInrAfter": 95359.89141976932,
       "asset": "INR",
-      "qtyAfter": 95621.46440185585
+      "qtyAfter": 95359.89141976932
      }
     ],
     "hasModeled": true
@@ -5141,7 +5141,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 1000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -5152,9 +5152,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 92376.00366666666,
-    "receivedInr": 95621.44354486854,
-    "lossInr": -3245.4398782018834,
-    "lossBps": -351.3293224843176,
+    "receivedInr": 95359.87082607341,
+    "lossInr": -2983.8671594067564,
+    "lossBps": -323.01323297919066,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -5193,11 +5193,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.0566664718935499,
-      "balanceInrAfter": 92375.94700019476,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.05625074690033216,
+      "balanceInrAfter": 92375.94741591976,
       "asset": "USDC",
-      "qtyAfter": 999.9993865671858
+      "qtyAfter": 999.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -5209,9 +5209,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 92375.94700019476,
+      "balanceInrAfter": 92375.94741591976,
       "asset": "USDC",
-      "qtyAfter": 999.9993865671858
+      "qtyAfter": 999.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -5222,11 +5222,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -7020.372026804122,
-      "balanceInrAfter": 99396.31902699888,
+      "detail": "USDC/INR book, average ₹99.0072 vs mid ₹92.3760 across 4 price levels",
+      "inr": -6631.218570213605,
+      "balanceInrAfter": 99007.16598613336,
       "asset": "INR",
-      "qtyAfter": 99396.31902699888
+      "qtyAfter": 99007.16598613336
      },
      {
       "id": "trade-fee",
@@ -5236,11 +5236,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹99,396",
-      "inr": 496.9815951349883,
-      "balanceInrAfter": 98899.3374318639,
+      "detail": "0.5% taker fee on ₹99,007",
+      "inr": 495.0358299306681,
+      "balanceInrAfter": 98512.1301562027,
       "asset": "INR",
-      "qtyAfter": 98899.3374318639
+      "qtyAfter": 98512.1301562027
      },
      {
       "id": "trade-fee-gst",
@@ -5251,10 +5251,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 89.45668712430052,
-      "balanceInrAfter": 98809.8807447396,
+      "inr": 89.10644938751648,
+      "balanceInrAfter": 98423.02370681518,
       "asset": "INR",
-      "qtyAfter": 98809.8807447396
+      "qtyAfter": 98423.02370681518
      },
      {
       "id": "tds",
@@ -5264,11 +5264,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹98,810 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 988.0988074474008,
-      "balanceInrAfter": 97821.7819372922,
+      "detail": "1% of ₹98,423 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 984.2302370681573,
+      "balanceInrAfter": 97438.79346974702,
       "asset": "INR",
-      "qtyAfter": 97821.7819372922
+      "qtyAfter": 97438.79346974702
      },
      {
       "id": "inr-withdrawal",
@@ -5280,9 +5280,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 97811.7819372922,
+      "balanceInrAfter": 97428.79346974702,
       "asset": "INR",
-      "qtyAfter": 97811.7819372922
+      "qtyAfter": 97428.79346974702
      },
      {
       "id": "vda-tax",
@@ -5292,11 +5292,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹7,020 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 2190.338392423655,
-      "balanceInrAfter": 95621.44354486854,
+      "detail": "31.2% of ₹6,631 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 2068.922643673606,
+      "balanceInrAfter": 95359.87082607341,
       "asset": "INR",
-      "qtyAfter": 95621.44354486854
+      "qtyAfter": 95359.87082607341
      }
     ],
     "hasModeled": true
@@ -5307,7 +5307,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 1000,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -5325,7 +5325,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 92376.00366666666,
       "asset": "USD",
@@ -5355,7 +5355,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 1000,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 92376.00366666666,
@@ -5371,7 +5371,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362998852,
       "balanceInrAfter": 92284.55142303667,
       "asset": "USD",
@@ -5401,7 +5401,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 1000,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -5419,7 +5419,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 92376.00366666666,
       "asset": "USD",
@@ -5449,7 +5449,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 1000,
-    "quoteCollectedAt": "2026-12-19T09:29:05Z",
+    "quoteCollectedAt": "2026-12-20T09:36:56Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -5467,7 +5467,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$11.27 charged on send (quote collected 2026-12-19)",
+      "detail": "$11.27 charged on send (quote collected 2026-12-20)",
       "inr": 1041.0775613233272,
       "balanceInrAfter": 91334.92610534333,
       "asset": "USD",
@@ -5643,7 +5643,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 1500,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -5654,9 +5654,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 138564.0055,
-    "receivedInr": 143437.20666606585,
-    "lossInr": -4873.201166065846,
-    "lossBps": -351.6931506476873,
+    "receivedInr": 143025.61451676936,
+    "lossInr": -4461.609016769362,
+    "lossBps": -321.98903320309705,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -5696,10 +5696,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.02782827109331265,
-      "balanceInrAfter": 138563.9776717289,
+      "inr": 0.027648137911455706,
+      "balanceInrAfter": 138563.9778518621,
       "asset": "USDC",
-      "qtyAfter": 1499.99969875
+      "qtyAfter": 1499.9997007
      },
      {
       "id": "exchange-deposit",
@@ -5711,9 +5711,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 138563.9776717289,
+      "balanceInrAfter": 138563.9778518621,
       "asset": "USDC",
-      "qtyAfter": 1499.99969875
+      "qtyAfter": 1499.9997007
      },
      {
       "id": "sell-for-inr",
@@ -5724,11 +5724,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -10530.56238511161,
-      "balanceInrAfter": 149094.54005684052,
+      "detail": "USDC/INR book, average ₹98.9882 vs mid ₹92.3760 across 4 price levels",
+      "inr": -9918.218772402906,
+      "balanceInrAfter": 148482.196624265,
       "asset": "INR",
-      "qtyAfter": 149094.54005684052
+      "qtyAfter": 148482.196624265
      },
      {
       "id": "trade-fee",
@@ -5738,11 +5738,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹1,49,095",
-      "inr": 745.4727002842119,
-      "balanceInrAfter": 148349.0673565563,
+      "detail": "0.5% taker fee on ₹1,48,482",
+      "inr": 742.4109831213136,
+      "balanceInrAfter": 147739.78564114368,
       "asset": "INR",
-      "qtyAfter": 148349.0673565563
+      "qtyAfter": 147739.78564114368
      },
      {
       "id": "trade-fee-gst",
@@ -5753,10 +5753,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 134.18508605114766,
-      "balanceInrAfter": 148214.88227050516,
+      "inr": 133.6339769618353,
+      "balanceInrAfter": 147606.15166418185,
       "asset": "INR",
-      "qtyAfter": 148214.88227050516
+      "qtyAfter": 147606.15166418185
      },
      {
       "id": "tds",
@@ -5766,11 +5766,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹1,48,215 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 1482.1488227050577,
-      "balanceInrAfter": 146732.7334478001,
+      "detail": "1% of ₹1,47,606 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 1476.0615166418138,
+      "balanceInrAfter": 146130.09014754003,
       "asset": "INR",
-      "qtyAfter": 146732.7334478001
+      "qtyAfter": 146130.09014754003
      },
      {
       "id": "inr-withdrawal",
@@ -5782,9 +5782,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 146722.7334478001,
+      "balanceInrAfter": 146120.09014754003,
       "asset": "INR",
-      "qtyAfter": 146722.7334478001
+      "qtyAfter": 146120.09014754003
      },
      {
       "id": "vda-tax",
@@ -5794,11 +5794,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹10,531 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 3285.5267817342537,
-      "balanceInrAfter": 143437.20666606585,
+      "detail": "31.2% of ₹9,918 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 3094.4756307706703,
+      "balanceInrAfter": 143025.61451676936,
       "asset": "INR",
-      "qtyAfter": 143437.20666606585
+      "qtyAfter": 143025.61451676936
      }
     ],
     "hasModeled": true
@@ -5809,7 +5809,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 1500,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -5820,9 +5820,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 138564.0055,
-    "receivedInr": 143437.18580907854,
-    "lossInr": -4873.18030907854,
-    "lossBps": -351.69164542364064,
+    "receivedInr": 143025.5939230734,
+    "lossInr": -4461.588423073408,
+    "lossBps": -321.98754698047526,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -5861,11 +5861,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647190810181,
-      "balanceInrAfter": 138563.9488335281,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.056250746914884076,
+      "balanceInrAfter": 138563.94924925308,
       "asset": "USDC",
-      "qtyAfter": 1499.9993865671856
+      "qtyAfter": 1499.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -5877,9 +5877,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 138563.9488335281,
+      "balanceInrAfter": 138563.94924925308,
       "asset": "USDC",
-      "qtyAfter": 1499.9993865671856
+      "qtyAfter": 1499.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -5890,11 +5890,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -10530.560193470767,
-      "balanceInrAfter": 149094.50902699886,
+      "detail": "USDC/INR book, average ₹98.9882 vs mid ₹92.3760 across 4 price levels",
+      "inr": -9918.216736880277,
+      "balanceInrAfter": 148482.16598613336,
       "asset": "INR",
-      "qtyAfter": 149094.50902699886
+      "qtyAfter": 148482.16598613336
      },
      {
       "id": "trade-fee",
@@ -5904,11 +5904,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹1,49,095",
-      "inr": 745.4725451349805,
-      "balanceInrAfter": 148349.03648186388,
+      "detail": "0.5% taker fee on ₹1,48,482",
+      "inr": 742.4108299306536,
+      "balanceInrAfter": 147739.7551562027,
       "asset": "INR",
-      "qtyAfter": 148349.03648186388
+      "qtyAfter": 147739.7551562027
      },
      {
       "id": "trade-fee-gst",
@@ -5919,10 +5919,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 134.18505812430521,
-      "balanceInrAfter": 148214.85142373957,
+      "inr": 133.63394938752754,
+      "balanceInrAfter": 147606.12120681518,
       "asset": "INR",
-      "qtyAfter": 148214.85142373957
+      "qtyAfter": 147606.12120681518
      },
      {
       "id": "tds",
@@ -5932,11 +5932,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹1,48,215 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 1482.1485142374004,
-      "balanceInrAfter": 146732.70290950217,
+      "detail": "1% of ₹1,47,606 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 1476.0612120681617,
+      "balanceInrAfter": 146130.05999474702,
       "asset": "INR",
-      "qtyAfter": 146732.70290950217
+      "qtyAfter": 146130.05999474702
      },
      {
       "id": "inr-withdrawal",
@@ -5948,9 +5948,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 146722.70290950217,
+      "balanceInrAfter": 146120.05999474702,
       "asset": "INR",
-      "qtyAfter": 146722.70290950217
+      "qtyAfter": 146120.05999474702
      },
      {
       "id": "vda-tax",
@@ -5960,11 +5960,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹10,531 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 3285.5171004236327,
-      "balanceInrAfter": 143437.18580907854,
+      "detail": "31.2% of ₹9,918 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 3094.4660716736107,
+      "balanceInrAfter": 143025.5939230734,
       "asset": "INR",
-      "qtyAfter": 143437.18580907854
+      "qtyAfter": 143025.5939230734
      }
     ],
     "hasModeled": true
@@ -5975,7 +5975,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 1500,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 138564.0055,
@@ -5991,7 +5991,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224363001762,
       "balanceInrAfter": 138472.55325636998,
       "asset": "USD",
@@ -6021,7 +6021,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 1500,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -6039,7 +6039,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 138564.0055,
       "asset": "USD",
@@ -6069,7 +6069,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 1500,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -6087,7 +6087,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 138564.0055,
       "asset": "USD",
@@ -6117,7 +6117,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 1500,
-    "quoteCollectedAt": "2026-12-19T09:29:29Z",
+    "quoteCollectedAt": "2026-12-20T09:37:20Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -6135,7 +6135,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$13.36 charged on send (quote collected 2026-12-19)",
+      "detail": "$13.36 charged on send (quote collected 2026-12-20)",
       "inr": 1234.1434089866525,
       "balanceInrAfter": 137329.86209101335,
       "asset": "USD",
@@ -6311,7 +6311,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 2000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -6322,9 +6322,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 184752.0073333333,
-    "receivedInr": 191252.9489302759,
-    "lossInr": -6500.941596942575,
-    "lossBps": -351.8739358113412,
+    "receivedInr": 190691.33761376934,
+    "lossInr": -5939.330280436028,
+    "lossBps": -321.4758186480848,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -6364,10 +6364,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.02782827109331265,
-      "balanceInrAfter": 184751.97950506222,
+      "inr": 0.027648137882351875,
+      "balanceInrAfter": 184751.97968519543,
       "asset": "USDC",
-      "qtyAfter": 1999.99969875
+      "qtyAfter": 1999.9997007
      },
      {
       "id": "exchange-deposit",
@@ -6379,9 +6379,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 184751.97950506222,
+      "balanceInrAfter": 184751.97968519543,
       "asset": "USDC",
-      "qtyAfter": 1999.99969875
+      "qtyAfter": 1999.9997007
      },
      {
       "id": "sell-for-inr",
@@ -6392,11 +6392,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -14040.7505517783,
-      "balanceInrAfter": 198792.73005684052,
+      "detail": "USDC/INR book, average ₹98.9786 vs mid ₹92.3760 across 4 price levels",
+      "inr": -13205.216939069564,
+      "balanceInrAfter": 197957.196624265,
       "asset": "INR",
-      "qtyAfter": 198792.73005684052
+      "qtyAfter": 197957.196624265
      },
      {
       "id": "trade-fee",
@@ -6406,11 +6406,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹1,98,793",
-      "inr": 993.9636502841895,
-      "balanceInrAfter": 197798.76640655633,
+      "detail": "0.5% taker fee on ₹1,97,957",
+      "inr": 989.7859831213136,
+      "balanceInrAfter": 196967.41064114368,
       "asset": "INR",
-      "qtyAfter": 197798.76640655633
+      "qtyAfter": 196967.41064114368
      },
      {
       "id": "trade-fee-gst",
@@ -6421,10 +6421,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 178.91345705115236,
-      "balanceInrAfter": 197619.85294950518,
+      "inr": 178.1614769618318,
+      "balanceInrAfter": 196789.24916418185,
       "asset": "INR",
-      "qtyAfter": 197619.85294950518
+      "qtyAfter": 196789.24916418185
      },
      {
       "id": "tds",
@@ -6434,11 +6434,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹1,97,620 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 1976.1985294950427,
-      "balanceInrAfter": 195643.65442001013,
+      "detail": "1% of ₹1,96,789 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 1967.8924916418327,
+      "balanceInrAfter": 194821.35667254002,
       "asset": "INR",
-      "qtyAfter": 195643.65442001013
+      "qtyAfter": 194821.35667254002
      },
      {
       "id": "inr-withdrawal",
@@ -6450,9 +6450,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 195633.65442001013,
+      "balanceInrAfter": 194811.35667254002,
       "asset": "INR",
-      "qtyAfter": 195633.65442001013
+      "qtyAfter": 194811.35667254002
      },
      {
       "id": "vda-tax",
@@ -6462,11 +6462,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹14,041 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 4380.705489734246,
-      "balanceInrAfter": 191252.9489302759,
+      "detail": "31.2% of ₹13,205 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 4120.019058770675,
+      "balanceInrAfter": 190691.33761376934,
       "asset": "INR",
-      "qtyAfter": 191252.9489302759
+      "qtyAfter": 190691.33761376934
      }
     ],
     "hasModeled": true
@@ -6477,7 +6477,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 2000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -6488,9 +6488,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 184752.0073333333,
-    "receivedInr": 191252.92807328852,
-    "lossInr": -6500.920739955211,
-    "lossBps": -351.8728068933031,
+    "receivedInr": 190691.31702007342,
+    "lossInr": -5939.309686740104,
+    "lossBps": -321.47470398112,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -6529,11 +6529,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647190810181,
-      "balanceInrAfter": 184751.9506668614,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.056250746885780245,
+      "balanceInrAfter": 184751.95108258643,
       "asset": "USDC",
-      "qtyAfter": 1999.9993865671856
+      "qtyAfter": 1999.9993910675428
      },
      {
       "id": "exchange-deposit",
@@ -6545,9 +6545,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 184751.9506668614,
+      "balanceInrAfter": 184751.95108258643,
       "asset": "USDC",
-      "qtyAfter": 1999.9993865671856
+      "qtyAfter": 1999.9993910675428
      },
      {
       "id": "sell-for-inr",
@@ -6558,11 +6558,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3964 vs mid ₹92.3760 across 1 price level",
-      "inr": -14040.748360137455,
-      "balanceInrAfter": 198792.69902699886,
+      "detail": "USDC/INR book, average ₹98.9786 vs mid ₹92.3760 across 4 price levels",
+      "inr": -13205.214903546934,
+      "balanceInrAfter": 197957.16598613336,
       "asset": "INR",
-      "qtyAfter": 198792.69902699886
+      "qtyAfter": 197957.16598613336
      },
      {
       "id": "trade-fee",
@@ -6572,11 +6572,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹1,98,793",
-      "inr": 993.9634951349872,
-      "balanceInrAfter": 197798.73553186387,
+      "detail": "0.5% taker fee on ₹1,97,957",
+      "inr": 989.7858299306536,
+      "balanceInrAfter": 196967.3801562027,
       "asset": "INR",
-      "qtyAfter": 197798.73553186387
+      "qtyAfter": 196967.3801562027
      },
      {
       "id": "trade-fee-gst",
@@ -6587,10 +6587,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 178.9134291243099,
-      "balanceInrAfter": 197619.82210273956,
+      "inr": 178.16144938752404,
+      "balanceInrAfter": 196789.21870681518,
       "asset": "INR",
-      "qtyAfter": 197619.82210273956
+      "qtyAfter": 196789.21870681518
      },
      {
       "id": "tds",
@@ -6600,11 +6600,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹1,97,620 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 1976.1982210273854,
-      "balanceInrAfter": 195643.62388171218,
+      "detail": "1% of ₹1,96,789 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 1967.8921870681515,
+      "balanceInrAfter": 194821.32651974703,
       "asset": "INR",
-      "qtyAfter": 195643.62388171218
+      "qtyAfter": 194821.32651974703
      },
      {
       "id": "inr-withdrawal",
@@ -6616,9 +6616,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 195633.62388171218,
+      "balanceInrAfter": 194811.32651974703,
       "asset": "INR",
-      "qtyAfter": 195633.62388171218
+      "qtyAfter": 194811.32651974703
      },
      {
       "id": "vda-tax",
@@ -6628,11 +6628,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹14,041 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 4380.695808423654,
-      "balanceInrAfter": 191252.92807328852,
+      "detail": "31.2% of ₹13,205 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 4120.009499673615,
+      "balanceInrAfter": 190691.31702007342,
       "asset": "INR",
-      "qtyAfter": 191252.92807328852
+      "qtyAfter": 190691.31702007342
      }
     ],
     "hasModeled": true
@@ -6643,7 +6643,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 2000,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 184752.0073333333,
@@ -6659,7 +6659,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362998852,
       "balanceInrAfter": 184660.55508970332,
       "asset": "USD",
@@ -6689,7 +6689,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 2000,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -6707,7 +6707,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 184752.0073333333,
       "asset": "USD",
@@ -6737,7 +6737,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 2000,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -6755,7 +6755,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 184752.0073333333,
       "asset": "USD",
@@ -6785,7 +6785,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 2000,
-    "quoteCollectedAt": "2026-12-19T09:29:29Z",
+    "quoteCollectedAt": "2026-12-20T09:37:21Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -6803,7 +6803,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$15.44 charged on send (quote collected 2026-12-19)",
+      "detail": "$15.44 charged on send (quote collected 2026-12-20)",
       "inr": 1426.285496613331,
       "balanceInrAfter": 183325.72183671998,
       "asset": "USD",
@@ -6979,7 +6979,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 3000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -6990,9 +6990,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 277128.011,
-    "receivedInr": 286707.002733771,
-    "lossInr": -9578.991733770992,
-    "lossBps": -345.6522384440955,
+    "receivedInr": 286022.78380776936,
+    "lossInr": -8894.772807769361,
+    "lossBps": -320.9626040930724,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -7032,10 +7032,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271151520312,
-      "balanceInrAfter": 277127.98317172885,
+      "inr": 0.027648137882351875,
+      "balanceInrAfter": 277127.9833518621,
       "asset": "USDC",
-      "qtyAfter": 2999.99969875
+      "qtyAfter": 2999.9997007
      },
      {
       "id": "exchange-deposit",
@@ -7047,9 +7047,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 277127.98317172885,
+      "balanceInrAfter": 277127.9833518621,
       "asset": "USDC",
-      "qtyAfter": 2999.99969875
+      "qtyAfter": 2999.9997007
      },
      {
       "id": "sell-for-inr",
@@ -7060,11 +7060,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3084 vs mid ₹92.3760 across 7 price levels",
-      "inr": -20797.155525768234,
-      "balanceInrAfter": 297925.1386974971,
+      "detail": "USDC/INR book, average ₹98.9691 vs mid ₹92.3760 across 4 price levels",
+      "inr": -19779.213272402936,
+      "balanceInrAfter": 296907.19662426505,
       "asset": "INR",
-      "qtyAfter": 297925.1386974971
+      "qtyAfter": 296907.19662426505
      },
      {
       "id": "trade-fee",
@@ -7074,11 +7074,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹2,97,925",
-      "inr": 1489.625693487469,
-      "balanceInrAfter": 296435.5130040096,
+      "detail": "0.5% taker fee on ₹2,96,907",
+      "inr": 1484.5359831213136,
+      "balanceInrAfter": 295422.66064114374,
       "asset": "INR",
-      "qtyAfter": 296435.5130040096
+      "qtyAfter": 295422.66064114374
      },
      {
       "id": "trade-fee-gst",
@@ -7089,10 +7089,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 268.1326248277328,
-      "balanceInrAfter": 296167.3803791819,
+      "inr": 267.2164769618539,
+      "balanceInrAfter": 295155.4441641819,
       "asset": "INR",
-      "qtyAfter": 296167.3803791819
+      "qtyAfter": 295155.4441641819
      },
      {
       "id": "tds",
@@ -7102,11 +7102,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹2,96,167 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 2961.673803791811,
-      "balanceInrAfter": 293205.70657539007,
+      "detail": "1% of ₹2,95,155 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 2951.5544416418415,
+      "balanceInrAfter": 292203.88972254004,
       "asset": "INR",
-      "qtyAfter": 293205.70657539007
+      "qtyAfter": 292203.88972254004
      },
      {
       "id": "inr-withdrawal",
@@ -7118,9 +7118,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 293195.70657539007,
+      "balanceInrAfter": 292193.88972254004,
       "asset": "INR",
-      "qtyAfter": 293195.70657539007
+      "qtyAfter": 292193.88972254004
      },
      {
       "id": "vda-tax",
@@ -7130,11 +7130,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹20,797 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 6488.703841619077,
-      "balanceInrAfter": 286707.002733771,
+      "detail": "31.2% of ₹19,779 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 6171.105914770684,
+      "balanceInrAfter": 286022.78380776936,
       "asset": "INR",
-      "qtyAfter": 286707.002733771
+      "qtyAfter": 286022.78380776936
      }
     ],
     "hasModeled": true
@@ -7145,7 +7145,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 3000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -7156,9 +7156,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 277128.011,
-    "receivedInr": 286706.9820304826,
-    "lossInr": -9578.971030482615,
-    "lossBps": -345.65149137820697,
+    "receivedInr": 286022.7632140734,
+    "lossInr": -8894.752214073378,
+    "lossBps": -320.9618609817604,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -7197,11 +7197,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647187899798,
-      "balanceInrAfter": 277127.9543335281,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.056250746885780245,
+      "balanceInrAfter": 277127.9547492531,
       "asset": "USDC",
-      "qtyAfter": 2999.999386567186
+      "qtyAfter": 2999.999391067543
      },
      {
       "id": "exchange-deposit",
@@ -7213,9 +7213,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 277127.9543335281,
+      "balanceInrAfter": 277127.9547492531,
       "asset": "USDC",
-      "qtyAfter": 2999.999386567186
+      "qtyAfter": 2999.999391067543
      },
      {
       "id": "sell-for-inr",
@@ -7226,11 +7226,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.3084 vs mid ₹92.3760 across 7 price levels",
-      "inr": -20797.153562791937,
-      "balanceInrAfter": 297925.10789632006,
+      "detail": "USDC/INR book, average ₹98.9691 vs mid ₹92.3760 across 4 price levels",
+      "inr": -19779.211236880277,
+      "balanceInrAfter": 296907.1659861334,
       "asset": "INR",
-      "qtyAfter": 297925.10789632006
+      "qtyAfter": 296907.1659861334
      },
      {
       "id": "trade-fee",
@@ -7240,11 +7240,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹2,97,925",
-      "inr": 1489.6255394815817,
-      "balanceInrAfter": 296435.4823568385,
+      "detail": "0.5% taker fee on ₹2,96,907",
+      "inr": 1484.5358299306827,
+      "balanceInrAfter": 295422.6301562027,
       "asset": "INR",
-      "qtyAfter": 296435.4823568385
+      "qtyAfter": 295422.6301562027
      },
      {
       "id": "trade-fee-gst",
@@ -7255,10 +7255,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 268.13259710668353,
-      "balanceInrAfter": 296167.3497597318,
+      "inr": 267.21644938754616,
+      "balanceInrAfter": 295155.41370681516,
       "asset": "INR",
-      "qtyAfter": 296167.3497597318
+      "qtyAfter": 295155.41370681516
      },
      {
       "id": "tds",
@@ -7268,11 +7268,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹2,96,167 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 2961.6734975973377,
-      "balanceInrAfter": 293205.67626213445,
+      "detail": "1% of ₹2,95,155 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 2951.5541370681603,
+      "balanceInrAfter": 292203.859569747,
       "asset": "INR",
-      "qtyAfter": 293205.67626213445
+      "qtyAfter": 292203.859569747
      },
      {
       "id": "inr-withdrawal",
@@ -7284,9 +7284,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 293195.67626213445,
+      "balanceInrAfter": 292193.859569747,
       "asset": "INR",
-      "qtyAfter": 293195.67626213445
+      "qtyAfter": 292193.859569747
      },
      {
       "id": "vda-tax",
@@ -7296,11 +7296,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹20,797 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 6488.69423165184,
-      "balanceInrAfter": 286706.9820304826,
+      "detail": "31.2% of ₹19,779 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 6171.096355673624,
+      "balanceInrAfter": 286022.7632140734,
       "asset": "INR",
-      "qtyAfter": 286706.9820304826
+      "qtyAfter": 286022.7632140734
      }
     ],
     "hasModeled": true
@@ -7311,7 +7311,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 3000,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 277128.011,
@@ -7327,7 +7327,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224363001762,
       "balanceInrAfter": 277036.55875637,
       "asset": "USD",
@@ -7357,7 +7357,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 3000,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -7375,7 +7375,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 277128.011,
       "asset": "USD",
@@ -7405,7 +7405,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 3000,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -7423,7 +7423,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 277128.011,
       "asset": "USD",
@@ -7453,7 +7453,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 3000,
-    "quoteCollectedAt": "2026-12-19T09:29:30Z",
+    "quoteCollectedAt": "2026-12-20T09:37:22Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -7471,7 +7471,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$19.63 charged on send (quote collected 2026-12-19)",
+      "detail": "$19.63 charged on send (quote collected 2026-12-20)",
       "inr": 1813.3409519767156,
       "balanceInrAfter": 275314.6700480233,
       "asset": "USD",
@@ -7647,7 +7647,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 5000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -7658,9 +7658,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 461880.0183333333,
-    "receivedInr": 476985.29918515094,
-    "lossInr": -15105.280851817632,
-    "lossBps": -327.0390632252103,
+    "receivedInr": 476679.99872545054,
+    "lossInr": -14799.980392117228,
+    "lossBps": -320.42911155849697,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -7700,10 +7700,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.02782827109331265,
-      "balanceInrAfter": 461879.9905050622,
+      "inr": 0.027648137882351875,
+      "balanceInrAfter": 461879.99068519543,
       "asset": "USDC",
-      "qtyAfter": 4999.99969875
+      "qtyAfter": 4999.9997007
      },
      {
       "id": "exchange-deposit",
@@ -7715,9 +7715,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 461879.9905050622,
+      "balanceInrAfter": 461879.99068519543,
       "asset": "USDC",
-      "qtyAfter": 4999.99969875
+      "qtyAfter": 4999.9997007
      },
      {
       "id": "sell-for-inr",
@@ -7728,11 +7728,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.0506 vs mid ₹92.3760 across 7 price levels",
-      "inr": -33372.96819243487,
-      "balanceInrAfter": 495252.9586974971,
+      "detail": "USDC/INR book, average ₹98.9598 vs mid ₹92.3760 across 5 price levels",
+      "inr": -32918.75932105398,
+      "balanceInrAfter": 494798.7500062494,
       "asset": "INR",
-      "qtyAfter": 495252.9586974971
+      "qtyAfter": 494798.7500062494
      },
      {
       "id": "trade-fee",
@@ -7742,11 +7742,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹4,95,253",
-      "inr": 2476.2647934874985,
-      "balanceInrAfter": 492776.6939040096,
+      "detail": "0.5% taker fee on ₹4,94,799",
+      "inr": 2473.9937500312226,
+      "balanceInrAfter": 492324.7562562182,
       "asset": "INR",
-      "qtyAfter": 492776.6939040096
+      "qtyAfter": 492324.7562562182
      },
      {
       "id": "trade-fee-gst",
@@ -7757,10 +7757,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 445.7276628277614,
-      "balanceInrAfter": 492330.9662411818,
+      "inr": 445.31887500564335,
+      "balanceInrAfter": 491879.43738121254,
       "asset": "INR",
-      "qtyAfter": 492330.9662411818
+      "qtyAfter": 491879.43738121254
      },
      {
       "id": "tds",
@@ -7770,11 +7770,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹4,92,331 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 4923.309662411804,
-      "balanceInrAfter": 487407.65657877,
+      "detail": "1% of ₹4,91,879 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 4918.794373812154,
+      "balanceInrAfter": 486960.6430074004,
       "asset": "INR",
-      "qtyAfter": 487407.65657877
+      "qtyAfter": 486960.6430074004
      },
      {
       "id": "inr-withdrawal",
@@ -7786,9 +7786,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 487397.65657877,
+      "balanceInrAfter": 486950.6430074004,
       "asset": "INR",
-      "qtyAfter": 487397.65657877
+      "qtyAfter": 486950.6430074004
      },
      {
       "id": "vda-tax",
@@ -7798,11 +7798,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹33,373 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 10412.35739361908,
-      "balanceInrAfter": 476985.29918515094,
+      "detail": "31.2% of ₹32,919 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 10270.644281949848,
+      "balanceInrAfter": 476679.99872545054,
       "asset": "INR",
-      "qtyAfter": 476985.29918515094
+      "qtyAfter": 476679.99872545054
      }
     ],
     "hasModeled": true
@@ -7813,7 +7813,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 5000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -7824,9 +7824,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 461880.0183333333,
-    "receivedInr": 476985.2784818625,
-    "lossInr": -15105.260148529196,
-    "lossBps": -327.03861498567596,
+    "receivedInr": 476679.97813313454,
+    "lossInr": -14799.959799801232,
+    "lossBps": -320.4286657215874,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -7865,11 +7865,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647187899798,
-      "balanceInrAfter": 461879.96166686143,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.056250746885780245,
+      "balanceInrAfter": 461879.9620825864,
       "asset": "USDC",
-      "qtyAfter": 4999.999386567186
+      "qtyAfter": 4999.999391067543
      },
      {
       "id": "exchange-deposit",
@@ -7881,9 +7881,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 461879.96166686143,
+      "balanceInrAfter": 461879.9620825864,
       "asset": "USDC",
-      "qtyAfter": 4999.999386567186
+      "qtyAfter": 4999.999391067543
      },
      {
       "id": "sell-for-inr",
@@ -7894,11 +7894,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹99.0506 vs mid ₹92.3760 across 7 price levels",
-      "inr": -33372.96622945857,
-      "balanceInrAfter": 495252.92789632,
+      "detail": "USDC/INR book, average ₹98.9598 vs mid ₹92.3760 across 5 price levels",
+      "inr": -32918.75728758419,
+      "balanceInrAfter": 494798.7193701706,
       "asset": "INR",
-      "qtyAfter": 495252.92789632
+      "qtyAfter": 494798.7193701706
      },
      {
       "id": "trade-fee",
@@ -7908,11 +7908,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹4,95,253",
-      "inr": 2476.264639481611,
-      "balanceInrAfter": 492776.6632568384,
+      "detail": "0.5% taker fee on ₹4,94,799",
+      "inr": 2473.993596850836,
+      "balanceInrAfter": 492324.7257733198,
       "asset": "INR",
-      "qtyAfter": 492776.6632568384
+      "qtyAfter": 492324.7257733198
      },
      {
       "id": "trade-fee-gst",
@@ -7923,10 +7923,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 445.7276351067121,
-      "balanceInrAfter": 492330.9356217317,
+      "inr": 445.31884743314004,
+      "balanceInrAfter": 491879.40692588664,
       "asset": "INR",
-      "qtyAfter": 492330.9356217317
+      "qtyAfter": 491879.40692588664
      },
      {
       "id": "tds",
@@ -7936,11 +7936,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹4,92,331 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 4923.309356217331,
-      "balanceInrAfter": 487407.62626551435,
+      "detail": "1% of ₹4,91,879 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 4918.794069258845,
+      "balanceInrAfter": 486960.6128566278,
       "asset": "INR",
-      "qtyAfter": 487407.62626551435
+      "qtyAfter": 486960.6128566278
      },
      {
       "id": "inr-withdrawal",
@@ -7952,9 +7952,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 487397.62626551435,
+      "balanceInrAfter": 486950.6128566278,
       "asset": "INR",
-      "qtyAfter": 487397.62626551435
+      "qtyAfter": 486950.6128566278
      },
      {
       "id": "vda-tax",
@@ -7964,11 +7964,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹33,373 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 10412.347783651843,
-      "balanceInrAfter": 476985.2784818625,
+      "detail": "31.2% of ₹32,919 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 10270.634723493247,
+      "balanceInrAfter": 476679.97813313454,
       "asset": "INR",
-      "qtyAfter": 476985.2784818625
+      "qtyAfter": 476679.97813313454
      }
     ],
     "hasModeled": true
@@ -7979,7 +7979,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 5000,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 461880.0183333333,
@@ -7995,7 +7995,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362995941,
       "balanceInrAfter": 461788.56608970335,
       "asset": "USD",
@@ -8025,7 +8025,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 5000,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -8043,7 +8043,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 461880.0183333333,
       "asset": "USD",
@@ -8073,7 +8073,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 5000,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -8091,7 +8091,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 461880.0183333333,
       "asset": "USD",
@@ -8121,7 +8121,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 5000,
-    "quoteCollectedAt": "2026-12-19T09:29:31Z",
+    "quoteCollectedAt": "2026-12-20T09:36:47Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -8139,7 +8139,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$28.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$28.00 charged on send (quote collected 2026-12-20)",
       "inr": 2586.5281026666635,
       "balanceInrAfter": 459293.49023066665,
       "asset": "USD",
@@ -8315,7 +8315,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 7500,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -8326,9 +8326,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 692820.0275,
-    "receivedInr": 714717.9339166308,
-    "lossInr": -21897.906416630838,
-    "lossBps": -316.06918892988904,
+    "receivedInr": 714729.7990165971,
+    "lossInr": -21909.77151659713,
+    "lossBps": -316.2404469694279,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -8368,10 +8368,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271151520312,
-      "balanceInrAfter": 692819.9996717288,
+      "inr": 0.027648137882351875,
+      "balanceInrAfter": 692819.9998518621,
       "asset": "USDC",
-      "qtyAfter": 7499.99969875
+      "qtyAfter": 7499.9997007
      },
      {
       "id": "exchange-deposit",
@@ -8383,9 +8383,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 692819.9996717288,
+      "balanceInrAfter": 692819.9998518621,
       "asset": "USDC",
-      "qtyAfter": 7499.99969875
+      "qtyAfter": 7499.9997007
      },
      {
       "id": "sell-for-inr",
@@ -8396,11 +8396,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹98.8988 vs mid ₹92.3760 across 9 price levels",
-      "inr": -48921.29269604548,
-      "balanceInrAfter": 741741.2923677743,
+      "detail": "USDC/INR book, average ₹98.9012 vs mid ₹92.3760 across 6 price levels",
+      "inr": -48938.944738029735,
+      "balanceInrAfter": 741758.9445898918,
       "asset": "INR",
-      "qtyAfter": 741741.2923677743
+      "qtyAfter": 741758.9445898918
      },
      {
       "id": "trade-fee",
@@ -8410,11 +8410,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹7,41,741",
-      "inr": 3708.706461838912,
-      "balanceInrAfter": 738032.5859059354,
+      "detail": "0.5% taker fee on ₹7,41,759",
+      "inr": 3708.794722949504,
+      "balanceInrAfter": 738050.1498669423,
       "asset": "INR",
-      "qtyAfter": 738032.5859059354
+      "qtyAfter": 738050.1498669423
      },
      {
       "id": "trade-fee-gst",
@@ -8425,10 +8425,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 667.567163130967,
-      "balanceInrAfter": 737365.0187428044,
+      "inr": 667.5830501308665,
+      "balanceInrAfter": 737382.5668168114,
       "asset": "INR",
-      "qtyAfter": 737365.0187428044
+      "qtyAfter": 737382.5668168114
      },
      {
       "id": "tds",
@@ -8438,11 +8438,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹7,37,365 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 7373.650187427993,
-      "balanceInrAfter": 729991.3685553764,
+      "detail": "1% of ₹7,37,383 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 7373.825668168138,
+      "balanceInrAfter": 730008.7411486433,
       "asset": "INR",
-      "qtyAfter": 729991.3685553764
+      "qtyAfter": 730008.7411486433
      },
      {
       "id": "inr-withdrawal",
@@ -8454,9 +8454,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 729981.3685553764,
+      "balanceInrAfter": 729998.7411486433,
       "asset": "INR",
-      "qtyAfter": 729981.3685553764
+      "qtyAfter": 729998.7411486433
      },
      {
       "id": "vda-tax",
@@ -8466,11 +8466,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹48,921 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 15263.434638745617,
-      "balanceInrAfter": 714717.9339166308,
+      "detail": "31.2% of ₹48,939 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 15268.942132046213,
+      "balanceInrAfter": 714729.7990165971,
       "asset": "INR",
-      "qtyAfter": 714717.9339166308
+      "qtyAfter": 714729.7990165971
      }
     ],
     "hasModeled": true
@@ -8481,7 +8481,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 7500,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -8492,9 +8492,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 692820.0275,
-    "receivedInr": 714717.9132692596,
-    "lossInr": -21897.88576925965,
-    "lossBps": -316.0688909106291,
+    "receivedInr": 714729.7784824428,
+    "lossInr": -21909.75098244287,
+    "lossBps": -316.2401505843142,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -8533,11 +8533,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647187899798,
-      "balanceInrAfter": 692819.9708335281,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.056250746827572584,
+      "balanceInrAfter": 692819.9712492531,
       "asset": "USDC",
-      "qtyAfter": 7499.999386567186
+      "qtyAfter": 7499.999391067543
      },
      {
       "id": "exchange-deposit",
@@ -8549,9 +8549,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 692819.9708335281,
+      "balanceInrAfter": 692819.9712492531,
       "asset": "USDC",
-      "qtyAfter": 7499.999386567186
+      "qtyAfter": 7499.999391067543
      },
      {
       "id": "sell-for-inr",
@@ -8562,11 +8562,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹98.8988 vs mid ₹92.3760 across 9 price levels",
-      "inr": -48921.29081625957,
-      "balanceInrAfter": 741741.2616497877,
+      "detail": "USDC/INR book, average ₹98.9012 vs mid ₹92.3760 across 6 price levels",
+      "inr": -48938.942791089765,
+      "balanceInrAfter": 741758.9140403429,
       "asset": "INR",
-      "qtyAfter": 741741.2616497877
+      "qtyAfter": 741758.9140403429
      },
      {
       "id": "trade-fee",
@@ -8576,11 +8576,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹7,41,741",
-      "inr": 3708.7063082489185,
-      "balanceInrAfter": 738032.5553415387,
+      "detail": "0.5% taker fee on ₹7,41,759",
+      "inr": 3708.7945702016586,
+      "balanceInrAfter": 738050.1194701412,
       "asset": "INR",
-      "qtyAfter": 738032.5553415387
+      "qtyAfter": 738050.1194701412
      },
      {
       "id": "trade-fee-gst",
@@ -8591,10 +8591,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 667.5671354847727,
-      "balanceInrAfter": 737364.988206054,
+      "inr": 667.5830226363614,
+      "balanceInrAfter": 737382.5364475049,
       "asset": "INR",
-      "qtyAfter": 737364.988206054
+      "qtyAfter": 737382.5364475049
      },
      {
       "id": "tds",
@@ -8604,11 +8604,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹7,37,365 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 7373.649882060592,
-      "balanceInrAfter": 729991.3383239934,
+      "detail": "1% of ₹7,37,383 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 7373.825364475022,
+      "balanceInrAfter": 730008.7110830299,
       "asset": "INR",
-      "qtyAfter": 729991.3383239934
+      "qtyAfter": 730008.7110830299
      },
      {
       "id": "inr-withdrawal",
@@ -8620,9 +8620,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 729981.3383239934,
+      "balanceInrAfter": 729998.7110830299,
       "asset": "INR",
-      "qtyAfter": 729981.3383239934
+      "qtyAfter": 729998.7110830299
      },
      {
       "id": "vda-tax",
@@ -8632,11 +8632,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹48,921 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 15263.425054733758,
-      "balanceInrAfter": 714717.9132692596,
+      "detail": "31.2% of ₹48,939 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 15268.932600587024,
+      "balanceInrAfter": 714729.7784824428,
       "asset": "INR",
-      "qtyAfter": 714717.9132692596
+      "qtyAfter": 714729.7784824428
      }
     ],
     "hasModeled": true
@@ -8647,7 +8647,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 7500,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 692820.0275,
@@ -8663,7 +8663,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362995941,
       "balanceInrAfter": 692728.57525637,
       "asset": "USD",
@@ -8693,7 +8693,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 7500,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -8711,7 +8711,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 692820.0275,
       "asset": "USD",
@@ -8741,7 +8741,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 7500,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -8759,7 +8759,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 692820.0275,
       "asset": "USD",
@@ -8789,7 +8789,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 7500,
-    "quoteCollectedAt": "2026-12-19T09:29:31Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -8807,7 +8807,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$38.45 charged on send (quote collected 2026-12-19)",
+      "detail": "$38.45 charged on send (quote collected 2026-12-20)",
       "inr": 3551.857340983348,
       "balanceInrAfter": 689268.1701590166,
       "asset": "USD",
@@ -8983,7 +8983,7 @@
     "shortName": "USDC via Solana",
     "family": "stablecoin",
     "amountUsd": 10000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -8994,9 +8994,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 923760.0366666666,
-    "receivedInr": 952117.9786815417,
-    "lossInr": -28357.942014875123,
-    "lossBps": -306.983858245298,
+    "receivedInr": 952553.5636393535,
+    "lossInr": -28793.526972686872,
+    "lossBps": -311.69920574380563,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -9036,10 +9036,10 @@
        "coinbase-spot"
       ],
       "detail": "5,000 lamport base + p75 priority 0 µlamports/CU × 30k CU, SOL at $60 = $0.0003",
-      "inr": 0.027828271151520312,
-      "balanceInrAfter": 923760.0088383955,
+      "inr": 0.027648137882351875,
+      "balanceInrAfter": 923760.0090185287,
       "asset": "USDC",
-      "qtyAfter": 9999.99969875
+      "qtyAfter": 9999.9997007
      },
      {
       "id": "exchange-deposit",
@@ -9051,9 +9051,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 923760.0088383955,
+      "balanceInrAfter": 923760.0090185287,
       "asset": "USDC",
-      "qtyAfter": 9999.99969875
+      "qtyAfter": 9999.9997007
      },
      {
       "id": "sell-for-inr",
@@ -9064,11 +9064,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹98.7735 vs mid ₹92.3760 across 10 price levels",
-      "inr": -63974.80872938491,
-      "balanceInrAfter": 987734.8175677804,
+      "detail": "USDC/INR book, average ₹98.8383 vs mid ₹92.3760 across 9 price levels",
+      "inr": -64622.84712020238,
+      "balanceInrAfter": 988382.8561387311,
       "asset": "INR",
-      "qtyAfter": 987734.8175677804
+      "qtyAfter": 988382.8561387311
      },
      {
       "id": "trade-fee",
@@ -9078,11 +9078,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹9,87,735",
-      "inr": 4938.674087838852,
-      "balanceInrAfter": 982796.1434799415,
+      "detail": "0.5% taker fee on ₹9,88,383",
+      "inr": 4941.914280693629,
+      "balanceInrAfter": 983440.9418580375,
       "asset": "INR",
-      "qtyAfter": 982796.1434799415
+      "qtyAfter": 983440.9418580375
      },
      {
       "id": "trade-fee-gst",
@@ -9093,10 +9093,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 888.9613358109491,
-      "balanceInrAfter": 981907.1821441306,
+      "inr": 889.5445705248276,
+      "balanceInrAfter": 982551.3972875127,
       "asset": "INR",
-      "qtyAfter": 981907.1821441306
+      "qtyAfter": 982551.3972875127
      },
      {
       "id": "tds",
@@ -9106,11 +9106,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹9,81,907 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 9819.071821441292,
-      "balanceInrAfter": 972088.1103226893,
+      "detail": "1% of ₹9,82,551 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 9825.51397287508,
+      "balanceInrAfter": 972725.8833146376,
       "asset": "INR",
-      "qtyAfter": 972088.1103226893
+      "qtyAfter": 972725.8833146376
      },
      {
       "id": "inr-withdrawal",
@@ -9122,9 +9122,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 972078.1103226893,
+      "balanceInrAfter": 972715.8833146376,
       "asset": "INR",
-      "qtyAfter": 972078.1103226893
+      "qtyAfter": 972715.8833146376
      },
      {
       "id": "vda-tax",
@@ -9134,11 +9134,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹63,975 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 19960.13164114754,
-      "balanceInrAfter": 952117.9786815417,
+      "detail": "31.2% of ₹64,623 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 20162.31967528409,
+      "balanceInrAfter": 952553.5636393535,
       "asset": "INR",
-      "qtyAfter": 952117.9786815417
+      "qtyAfter": 952553.5636393535
      }
     ],
     "hasModeled": true
@@ -9149,7 +9149,7 @@
     "shortName": "USDC via Base",
     "family": "stablecoin",
     "amountUsd": 10000,
-    "quoteCollectedAt": "2026-12-19T09:29:32.347Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23.093Z",
     "caveats": [
      "Indian exchanges price stablecoins above the mid-market rate. That premium is a market quirk driven by tax friction and limited ramps, not a fee advantage, and it can shrink or vanish.",
      "Profit on selling a virtual digital asset is taxed at a flat 30% plus 4% cess, with no deduction for fees and no loss set-off. We reserve that tax on any gain over a mid-market cost basis. If the USDC is received as payment for services, the treatment differs: talk to a CA.",
@@ -9160,9 +9160,9 @@
     ],
     "midRate": 92.37600366666666,
     "idealInr": 923760.0366666666,
-    "receivedInr": 952117.9580341746,
-    "lossInr": -28357.92136750801,
-    "lossBps": -306.9836347308971,
+    "receivedInr": 952553.5432017428,
+    "lossInr": -28793.506535076187,
+    "lossBps": -311.69898450008566,
     "hops": [
      {
       "id": "onramp-deposit",
@@ -9201,11 +9201,11 @@
        "base-rpc",
        "coinbase-spot"
       ],
-      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1566 = $0.0006",
-      "inr": 0.05666647187899798,
-      "balanceInrAfter": 923759.9800001947,
+      "detail": "0.0060 gwei × 65k gas + L1 data fee, ETH at $1552 = $0.0006",
+      "inr": 0.056250746943987906,
+      "balanceInrAfter": 923759.9804159197,
       "asset": "USDC",
-      "qtyAfter": 9999.999386567186
+      "qtyAfter": 9999.999391067542
      },
      {
       "id": "exchange-deposit",
@@ -9217,9 +9217,9 @@
       ],
       "detail": "$0.00 to deposit USDC (published schedule)",
       "inr": 0,
-      "balanceInrAfter": 923759.9800001947,
+      "balanceInrAfter": 923759.9804159197,
       "asset": "USDC",
-      "qtyAfter": 9999.999386567186
+      "qtyAfter": 9999.999391067542
      },
      {
       "id": "sell-for-inr",
@@ -9230,11 +9230,11 @@
        "coindcx-orderbook",
        "mid-market"
       ],
-      "detail": "USDC/INR book, average ₹98.7735 vs mid ₹92.3760 across 10 price levels",
-      "inr": -63974.80684960529,
-      "balanceInrAfter": 987734.7868498,
+      "detail": "USDC/INR book, average ₹98.8383 vs mid ₹92.3760 across 9 price levels",
+      "inr": -64622.84531689482,
+      "balanceInrAfter": 988382.8257328145,
       "asset": "INR",
-      "qtyAfter": 987734.7868498
+      "qtyAfter": 988382.8257328145
      },
      {
       "id": "trade-fee",
@@ -9244,11 +9244,11 @@
       "sourceIds": [
        "coindcx-trading-fee"
       ],
-      "detail": "0.5% taker fee on ₹9,87,735",
-      "inr": 4938.673934248975,
-      "balanceInrAfter": 982796.112915551,
+      "detail": "0.5% taker fee on ₹9,88,383",
+      "inr": 4941.914128664066,
+      "balanceInrAfter": 983440.9116041504,
       "asset": "INR",
-      "qtyAfter": 982796.112915551
+      "qtyAfter": 983440.9116041504
      },
      {
       "id": "trade-fee-gst",
@@ -9259,10 +9259,10 @@
        "gst-on-fees"
       ],
       "detail": "18% of the trading fee",
-      "inr": 888.9613081648713,
-      "balanceInrAfter": 981907.1516073862,
+      "inr": 889.5445431595435,
+      "balanceInrAfter": 982551.3670609909,
       "asset": "INR",
-      "qtyAfter": 981907.1516073862
+      "qtyAfter": 982551.3670609909
      },
      {
       "id": "tds",
@@ -9272,11 +9272,11 @@
       "sourceIds": [
        "tds-194s"
       ],
-      "detail": "1% of ₹9,81,907 (proceeds net of fee and GST), withheld by the exchange",
-      "inr": 9819.071516073891,
-      "balanceInrAfter": 972088.0800913123,
+      "detail": "1% of ₹9,82,551 (proceeds net of fee and GST), withheld by the exchange",
+      "inr": 9825.513670609915,
+      "balanceInrAfter": 972725.853390381,
       "asset": "INR",
-      "qtyAfter": 972088.0800913123
+      "qtyAfter": 972725.853390381
      },
      {
       "id": "inr-withdrawal",
@@ -9288,9 +9288,9 @@
       ],
       "detail": "₹10 per withdrawal (assumption)",
       "inr": 10,
-      "balanceInrAfter": 972078.0800913123,
+      "balanceInrAfter": 972715.853390381,
       "asset": "INR",
-      "qtyAfter": 972078.0800913123
+      "qtyAfter": 972715.853390381
      },
      {
       "id": "vda-tax",
@@ -9300,11 +9300,11 @@
       "sourceIds": [
        "vda-tax-115bbh"
       ],
-      "detail": "31.2% of ₹63,975 gain over a mid-market cost basis. Fees are not deductible.",
-      "inr": 19960.12205713766,
-      "balanceInrAfter": 952117.9580341746,
+      "detail": "31.2% of ₹64,623 gain over a mid-market cost basis. Fees are not deductible.",
+      "inr": 20162.310188638163,
+      "balanceInrAfter": 952553.5432017428,
       "asset": "INR",
-      "qtyAfter": 952117.9580341746
+      "qtyAfter": 952553.5432017428
      }
     ],
     "hasModeled": true
@@ -9315,7 +9315,7 @@
     "shortName": "WorldRemit",
     "family": "provider",
     "amountUsd": 10000,
-    "quoteCollectedAt": "2026-12-19T08:44:31.133371Z",
+    "quoteCollectedAt": "2026-12-20T08:44:46.419999Z",
     "caveats": [],
     "midRate": 92.37600366666666,
     "idealInr": 923760.0366666666,
@@ -9331,7 +9331,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.99 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.99 charged on send (quote collected 2026-12-20)",
       "inr": 91.45224362995941,
       "balanceInrAfter": 923668.5844230367,
       "asset": "USD",
@@ -9361,7 +9361,7 @@
     "shortName": "Western Union",
     "family": "provider",
     "amountUsd": 10000,
-    "quoteCollectedAt": "2026-12-19T09:01:29.723069Z",
+    "quoteCollectedAt": "2026-12-20T09:00:52.664340Z",
     "caveats": [
      "Online bank-to-bank pricing. Cash pickup and card funding are priced differently."
     ],
@@ -9379,7 +9379,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 923760.0366666666,
       "asset": "USD",
@@ -9409,7 +9409,7 @@
     "shortName": "Remitly",
     "family": "provider",
     "amountUsd": 10000,
-    "quoteCollectedAt": "2026-12-19T08:44:59.999428Z",
+    "quoteCollectedAt": "2026-12-20T08:45:10.149762Z",
     "caveats": [
      "Remitly rates in comparison feeds can reflect promotional first-transfer pricing. Repeat transfers may get a lower rate."
     ],
@@ -9427,7 +9427,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$0.00 charged on send (quote collected 2026-12-19)",
+      "detail": "$0.00 charged on send (quote collected 2026-12-20)",
       "inr": 0,
       "balanceInrAfter": 923760.0366666666,
       "asset": "USD",
@@ -9457,7 +9457,7 @@
     "shortName": "Wise",
     "family": "provider",
     "amountUsd": 10000,
-    "quoteCollectedAt": "2026-12-19T09:29:32Z",
+    "quoteCollectedAt": "2026-12-20T09:37:23Z",
     "caveats": [
      "Wise publishes the comparison feed this data comes from. Its own rate is the mid-market rate it uses; all fees are in the upfront fee."
     ],
@@ -9475,7 +9475,7 @@
       "sourceIds": [
        "wise-comparisons"
       ],
-      "detail": "$48.91 charged on send (quote collected 2026-12-19)",
+      "detail": "$48.91 charged on send (quote collected 2026-12-20)",
       "inr": 4518.110339336679,
       "balanceInrAfter": 919241.92632733,
       "asset": "USD",
@@ -9660,9 +9660,9 @@
   "stablecoin": {
    "routeId": "usdc-solana",
    "name": "USDC via Solana",
-   "lossInr": -3245.46073518919
+   "lossInr": -2983.8877531026665
   },
-  "text": "Sending $1,000 to India today: a Chase wire loses ₹3,275, Remitly loses ₹346, the USDC via Solana route lands ₹3,245 above mid-market even after tax. Here's every hop."
+  "text": "Sending $1,000 to India today: a Chase wire loses ₹3,275, Remitly loses ₹346, the USDC via Solana route lands ₹2,984 above mid-market even after tax. Here's every hop."
  },
  "sources": [
   {
